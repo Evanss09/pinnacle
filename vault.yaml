@@ -259,39 +259,6 @@
 # ---- All three below: oEmbed 200 with matching title, channel = World Series of Poker (the ORGANIZER's
 # ---- own channel), playabilityStatus OK, 19-24 min full highlight edits — verified locally 2026-08-09.
 
-# oembed title: "HIGHLIGHTS | $10,000 Main Event | Final Table" | channel: World Series of Poker
-- id: wsop-2026-final-table-day-1-jumalon
-  title: "Jumalon Takes Command — WSOP Main Event Final Table Day 1"
-  subject: "Lucas Jumalon"
-  date: "2026-08-03"
-  category: mind
-  video_url: "https://www.youtube.com/watch?v=DtBU-JcgnkU"
-  one_liner: "Nine return to the Horseshoe for poker's crown; two fall, and 22-year-old Lucas Jumalon stacks 212 million — double his nearest rival — to take command."
-  event_id: wsop-2026-final-table-day-1
-  verified: "2026-08-09"
-
-# oembed title: "HIGHLIGHTS | $10,000 Main Event | Final Table Pt 2" | channel: World Series of Poker
-- id: wsop-2026-final-table-day-2-biggest-pot
-  title: "The 188 Million Pot — WSOP Main Event Final Table Day 2"
-  subject: "Lauri Saaskilahti"
-  date: "2026-08-04"
-  category: mind
-  video_url: "https://www.youtube.com/watch?v=_IiFpKlPB1k"
-  one_liner: "Five bust in a single night, and Saaskilahti drags the biggest pot of the whole Main Event — 188.5 million with pocket tens — to force heads-up against Jumalon."
-  event_id: wsop-2026-final-table-day-2
-  verified: "2026-08-09"
-
-# oembed title: "HIGHLIGHTS | $10,000 Main Event | Final Table Finale" | channel: World Series of Poker
-- id: wsop-2026-final-table-day-3-champion
-  title: "Wire to Wire — Jumalon is World Champion"
-  subject: "Lucas Jumalon"
-  date: "2026-08-05"
-  category: mind
-  video_url: "https://www.youtube.com/watch?v=OjAlvTqwQuc"
-  one_liner: "Seventeen heads-up hands settle it — 22-year-old Lucas Jumalon beats Lauri Saaskilahti for $10 million and becomes the second-youngest Main Event champion ever."
-  event_id: wsop-2026-final-table-day-3
-  verified: "2026-08-09"
-
 # ---- All THREE below backfilled 2026-08-25 BY HAND from a local session, because youtube egress
 # ---- regressed AGAIN in the cloud routines from 2026-08-16 (curl 403 + WebFetch EGRESS_BLOCKED,
 # ---- proxy connect_rejected on www.youtube.com). NOT the same situation for all three:
@@ -303,28 +270,6 @@
 # ---- official channel, AND duration checked ("lengthSeconds" on the watch page, cross-checked with
 # ---- yt-dlp) — a title match alone would not have caught the 45-second CODJnhDoYfY teaser that
 # ---- nearly got vaulted as the TdF stage-20 highlight.
-
-# oembed title: "FULL FIGHT HIGHLIGHT RECAP - MVPW05 | Undisputed Glory & A Night of Statement Wins" | channel: MVP - Most Valuable Promotions (the promoter's own channel) | duration 11:11 (671s)
-- id: mvpw05-thorslund-undisputed-bantamweight
-  title: "Thorslund Takes Every Belt — MVPW-05"
-  subject: "Dina Thorslund"
-  date: "2026-08-08"
-  category: strength
-  video_url: "https://www.youtube.com/watch?v=JfiGu17EC_Y"
-  one_liner: "Thorslund shuts out Cherneka Johnson 100-90 on all three cards in Orlando to leave with every bantamweight belt and the Ring title."
-  event_id: mvpw05-johnson-thorslund-undisputed
-  verified: "2026-08-25"
-
-# oembed title: "Relive UFC 330 in SLOW MOTION 👀 | Fight Motion" | channel: UFC (official — UFC gates full-fight highlights to Paramount+/Fight Pass, so Fight Motion is the free official recap) | duration 8:21 (501s)
-- id: ufc-330-makhachev-17th-straight
-  title: "A Record 17th Straight — UFC 330"
-  subject: "Islam Makhachev"
-  date: "2026-08-15"
-  category: strength
-  video_url: "https://www.youtube.com/watch?v=fj59zJqgyLw"
-  one_liner: "Makhachev outpoints Ian Machado Garry to keep the welterweight title and take the longest win streak in UFC history — the card's best exchanges in slow motion, UFC's own post-event recap."
-  event_id: ufc-330-makhachev-machado-garry
-  verified: "2026-08-25"
 
 # oembed title: "[EN] TEAM VISION vs Team Spirit - Game 5 - The International 2026 - Grand Final" | channel: dota2 (official — matches the event's own youtube_channel; PGL/DotaCinema edits are reuploads, not the rights holder) | duration 1:24:50 (5090s)
 - id: ti-2026-grand-final-spirit-third-aegis

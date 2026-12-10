@@ -13,6 +13,8 @@ Owner: Brad. This file is the complete spec — read it fully before building an
 - **Traveler-first.** Brad travels constantly. All times UTC-anchored (calendar clients auto-convert). Prefer globally accessible YouTube/free sources; he also holds premium subs for the paywalled leagues, so paywalled ≠ excluded, just labeled.
 - **One source of truth.** Everything (calendar feeds + dashboard) generates from a single `events.yaml`. Refresh runs edit that one file; a build script regenerates all outputs.
 
+> **Focus change (Brad, 2026-12-09):** the dashboard is now **The Channel** first: an always-on player running highlights and replays of whatever just happened, like a Twitch channel. Rules in `reel.yaml`, programmed hourly by `highlights.py`. This supersedes "Not 24/7" for the dashboard; the calendar feeds keep the strict filter.
+
 ## 2. Deliverables
 
 1. **Two .ics calendar feeds** (subscribable URLs via GitHub Pages):
@@ -105,7 +107,7 @@ Host on GitHub Pages (free). Keep build.py dependency-light: `pyyaml` + stdlib. 
 | Chess WCC | Entire match (every game is the final). Candidates: last 3 rounds + any tiebreak. |
 | Norway Chess / Tata Steel / Freestyle GS / Sinquefield Cup / GCT Finals | Final round day + armageddon/playoffs/knockout finals. |
 | FIDE World Rapid & Blitz | Final day of the Rapid + final day of the Blitz (two entries). |
-| Poker | WSOP Main Event **final day only** (the day the champion is crowned). No other poker — no earlier final-table days, no Triton/high-roller series (tightened 2026-08-31). |
+| Poker | **Nothing** (Brad, 2026-12-09: "still see way too much poker"). Not in the calendar, the Vault or The Channel. |
 | Esports (TI, LoL Worlds, CS2 Majors) | Grand finals only; semis → radar. |
 | F1 | Monaco + any race where the title can be clinched + season finale. |
 | Le Mans / Isle of Man TT / UTMB / Kona / World Marathon Majors (all seven, elite races) / HYROX Elite Series + Worlds / WSM / CrossFit Games finals | The event **is** the pinnacle — include whole (key sessions only for multi-day: e.g. Le Mans start + final 2 hours as separate entries; marathons = elite-race window; HYROX = the Elite 15 Singles day of each Elite Series race — 5/season, the format that replaced Majors in 2026/27 — plus the World Championships Elite days). |
@@ -117,7 +119,7 @@ Host on GitHub Pages (free). Keep build.py dependency-light: `pyyaml` + stdlib. 
 
 **Master event list** (culled by Brad; recalibrated 2026-08-31 — more mind/space/endurance, less combat/poker):
 Team: FIFA WC, UCL final, Stanley Cup Final, World Series, NBA Finals, Super Bowl, Rugby WC (2027), Cricket WC/T20 finals.
-Mind: World Chess Championship, Candidates, Norway Chess, Tata Steel, Freestyle Chess GS, Sinquefield Cup + GCT Finals, FIDE World Rapid & Blitz, The International, LoL Worlds final, CS2 Major finals, WSOP Main Event final day only.
+Mind: World Chess Championship, Candidates, Norway Chess, Tata Steel, Freestyle Chess GS, Sinquefield Cup + GCT Finals, FIDE World Rapid & Blitz, The International, LoL Worlds final, CS2 Major finals.
 Adventure: IFSC WCups+Worlds, Red Bull Rampage, Cliff Diving, X-Alps, UTMB, Ironman Worlds, Vendée Globe (2028), Eddie Aikau/Nazaré, WSL Finals, one-off specials.
 Endurance/athletics: World Athletics Champs, Diamond League Final, all seven World Marathon Majors (Tokyo, Boston, London, Sydney, Berlin, Chicago, NYC — elite races), HYROX World Championships, Tour de France (mountain queen stages + final GC-decisive stage + Paris), cycling Worlds.
 Motor/machines: F1 (per rule above), Le Mans, Isle of Man TT, rocket launches & space milestones (per rule above — weighted up).

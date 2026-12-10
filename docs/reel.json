@@ -1,0 +1,867 @@
+{
+"updated": "2026-12-10T03:25:04Z",
+"clips": [
+{
+"id": "XMgVNOQh8nU",
+"title": "The Catch Up Day 1: Pipe goes unruly, JJF is back, Tema takes over, Mamiya’s mission begins",
+"published": "2026-12-10T02:44:12+00:00",
+"channel": "WSL",
+"category": "adventure",
+"weight": 1.3,
+"marquee": false,
+"seconds": 104
+},
+{
+"id": "HWRfE1iN2Yw",
+"title": "A Legendary Encounter || Gukesh vs Javokhir Sindarov || FIDE Chess World Championship 2026 | GAME 12",
+"published": "2026-12-08T18:11:07+00:00",
+"channel": "agadmator",
+"category": "mind",
+"weight": 1.6,
+"marquee": false,
+"seconds": 1210
+},
+{
+"id": "rfiXcucN-2E",
+"title": "Starship Flight 15 4K Slow Mo Super Cut with Raw Audio!",
+"published": "2026-11-17T23:00:00+00:00",
+"channel": "Everyday Astronaut",
+"category": "space",
+"weight": 1.5,
+"marquee": true,
+"seconds": 875
+},
+{
+"id": "lvbukcgWkbE",
+"title": "London 2026 Doubles Men Elite 15 | Highlights | HYROX",
+"published": "2026-12-07T18:08:41+00:00",
+"channel": "HYROX",
+"category": "endurance",
+"weight": 1.6,
+"marquee": false,
+"seconds": 1136
+},
+{
+"id": "00HGDLmo5Tk",
+"title": "BRILLIANT QUEEN SACRIFICE AT WORLD CHESS CHAMPIONSHIP!",
+"published": "2026-12-08T17:33:39+00:00",
+"channel": "GothamChess",
+"category": "mind",
+"weight": 1.3,
+"marquee": false,
+"seconds": 1314
+},
+{
+"id": "fsGXnwySQYU",
+"title": "Highlights: Lexus Pipe Masters 2026 - Day 1",
+"published": "2026-12-10T02:36:43+00:00",
+"channel": "WSL",
+"category": "adventure",
+"weight": 1.3,
+"marquee": false,
+"seconds": 63
+},
+{
+"id": "qY5SdQa7-jA",
+"title": "Álvarez's Extra-Time Screamer",
+"published": "2026-07-11",
+"line": "A 25-yard rocket into the top corner in the 112th minute, breaking Switzerland's resistance and sending the champions through.",
+"channel": "The Vault",
+"category": "team",
+"classic": true,
+"seconds": null
+},
+{
+"id": "Iy6e0njol1o",
+"title": "Friendship Never Ends || Hans vs Magnus || London Chess Classic 2026",
+"published": "2026-12-08T11:44:40+00:00",
+"channel": "agadmator",
+"category": "mind",
+"weight": 1.6,
+"marquee": false,
+"seconds": 656
+},
+{
+"id": "oWR4rSmVrMQ",
+"title": "London 2026 Doubles Women Elite 15 | Highlights | HYROX",
+"published": "2026-12-07T18:07:59+00:00",
+"channel": "HYROX",
+"category": "endurance",
+"weight": 1.6,
+"marquee": false,
+"seconds": 1012
+},
+{
+"id": "079WsamV0ek",
+"title": "24 HOURS OF LE MANS - 2026 BEST OF",
+"published": "2026-12-09T13:30:33+00:00",
+"channel": "Le Mans",
+"category": "motor",
+"weight": 1.0,
+"marquee": false,
+"seconds": 201
+},
+{
+"id": "Nasf6zY0hSw",
+"title": "USA Women Rewrite the Record Books! 🇺🇸 | World Aquatics Swimming Championships (25m)",
+"published": "2026-12-08T12:30:10+00:00",
+"channel": "World Aquatics",
+"category": "endurance",
+"weight": 1.3,
+"marquee": false,
+"seconds": 246
+},
+{
+"id": "jspDW18pYfw",
+"title": "Javokhir Sindarov vs Gukesh D || FIDE Chess World Championship 2026 || GAME 11",
+"published": "2026-12-07T20:03:14+00:00",
+"channel": "agadmator",
+"category": "mind",
+"weight": 1.6,
+"marquee": false,
+"seconds": 887
+},
+{
+"id": "8ySMdUIF3cY",
+"title": "Starship - Go For Orbit",
+"published": "2026-11-07T15:00:36+00:00",
+"channel": "SpaceX",
+"category": "space",
+"weight": 1.6,
+"marquee": true,
+"seconds": 1270
+},
+{
+"id": "BWG_TzvFwxc",
+"title": "Chamonix Lead Final — A First World Cup Gold",
+"published": "2026-07-12",
+"line": "Seven years of World Cup podiums without a win, and the Olympic champion finally topped one in Chamonix.",
+"channel": "The Vault",
+"category": "adventure",
+"classic": true,
+"seconds": 1097
+},
+{
+"id": "frzHHsMICpc",
+"title": "London 2026 Singles Women Elite 15 | Highlights | HYROX",
+"published": "2026-12-07T18:07:18+00:00",
+"channel": "HYROX",
+"category": "endurance",
+"weight": 1.6,
+"marquee": false,
+"seconds": 1051
+},
+{
+"id": "tanMSD59hc8",
+"title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
+"published": "2026-12-08T15:00:39+00:00",
+"channel": "Formula 1",
+"category": "motor",
+"weight": 1.2,
+"marquee": false,
+"seconds": 763
+},
+{
+"id": "ZC2PMJxeo1U",
+"title": "Natural Stone Medley (Group 2) | 2026 World's Strongest Man",
+"published": "2026-12-09T21:16:06+00:00",
+"channel": "World's Strongest Man",
+"category": "strength",
+"weight": 0.9,
+"marquee": false,
+"seconds": 582
+},
+{
+"id": "aJrUCvqAw_U",
+"title": "Gukesh D vs Javokhir Sindarov || FIDE Chess World Championship 2026 || GAME 10",
+"published": "2026-12-06T19:09:04+00:00",
+"channel": "agadmator",
+"category": "mind",
+"weight": 1.6,
+"marquee": false,
+"seconds": 1092
+},
+{
+"id": "cirEMpN1Qyw",
+"title": "London 2026 Singles Men Elite 15 | Highlights | HYROX",
+"published": "2026-12-07T18:05:50+00:00",
+"channel": "HYROX",
+"category": "endurance",
+"weight": 1.6,
+"marquee": false,
+"seconds": 1100
+},
+{
+"id": "RSo6DcD01k0",
+"title": "200m Butterfly World Record",
+"published": "2026-07-05",
+"line": "2:01.65 — the oldest record in women's swimming, a 2009 super-suit mark, finally erased.",
+"channel": "The Vault",
+"category": "endurance",
+"classic": true,
+"seconds": 315
+},
+{
+"id": "JC1NPJ8rGKI",
+"title": "Max Verstappen's Fastest Lap | 2026 Abu Dhabi Grand Prix | DHL",
+"published": "2026-12-06T20:27:25+00:00",
+"channel": "Formula 1",
+"category": "motor",
+"weight": 1.2,
+"marquee": false,
+"seconds": 124
+},
+{
+"id": "L-JLaKdy2ls",
+"title": "Circus Press Medley (Group 2) | 2026 World's Strongest Man",
+"published": "2026-12-09T21:07:47+00:00",
+"channel": "World's Strongest Man",
+"category": "strength",
+"weight": 0.9,
+"marquee": false,
+"seconds": 456
+},
+{
+"id": "mVvT1GQS7ps",
+"title": "Hubert Kos takes centre stage | World Aquatics Swimming Championships (25m) | Men's 200m Backstroke",
+"published": "2026-12-07T02:00:07+00:00",
+"channel": "World Aquatics",
+"category": "endurance",
+"weight": 1.3,
+"marquee": false,
+"seconds": 142
+},
+{
+"id": "_vRuJsf49Zo",
+"title": "Highlights | Palmeiras v Toluca FC | FIFA Derby of the Americas",
+"published": "2026-12-09T22:34:54+00:00",
+"channel": "FIFA",
+"category": "team",
+"weight": 0.7,
+"marquee": false,
+"seconds": 120
+},
+{
+"id": "KPHRi98gXcQ",
+"title": "The very best of Marc Marquez in 2026 ✌️🐜",
+"published": "2026-12-07T18:00:33+00:00",
+"channel": "MotoGP",
+"category": "motor",
+"weight": 1.0,
+"marquee": false,
+"seconds": 345
+},
+{
+"id": "6HaHNYjnghE",
+"title": "World Cup 2026 Final — Spain 1-0 Argentina",
+"published": "2026-07-19",
+"line": "Ferran Torres in the 106th minute settles it — Spain complete an unbeaten tournament for their second title, past Emiliano Martínez's record 11 saves.",
+"channel": "The Vault",
+"category": "team",
+"classic": true,
+"seconds": 117
+},
+{
+"id": "RBktBAY9efg",
+"title": "SailGP Season Finale in Flowmotion 🎥",
+"published": "2026-12-07T18:00:09+00:00",
+"channel": "SailGP",
+"category": "adventure",
+"weight": 1.0,
+"marquee": false,
+"seconds": 246
+},
+{
+"id": "D9JOjuCW4oM",
+"title": "A Last Night to Remember | About Last Night | World Aquatics Swimming Championships (25m)",
+"published": "2026-12-06T21:36:18+00:00",
+"channel": "World Aquatics",
+"category": "endurance",
+"weight": 1.3,
+"marquee": false,
+"seconds": 667
+},
+{
+"id": "Fj1j7mzKkBA",
+"title": "Top NHL Saves of Week 10 | 2026-27 Season",
+"published": "2026-12-09T16:30:05+00:00",
+"channel": "NHL",
+"category": "team",
+"weight": 0.7,
+"marquee": false,
+"seconds": 609
+},
+{
+"id": "aPbqp4PSNwE",
+"title": "2026 UCI Mountain Bike World Cup - Season Highlights",
+"published": "2026-12-04T09:00:28+00:00",
+"channel": "UCI",
+"category": "endurance",
+"weight": 1.1,
+"marquee": false,
+"seconds": 547
+},
+{
+"id": "y1bfNXFB3EY",
+"title": "NBA's Nightly Recap | December 8, 2026",
+"published": "2026-12-09T07:02:34+00:00",
+"channel": "NBA",
+"category": "team",
+"weight": 0.7,
+"marquee": false,
+"seconds": 1261
+},
+{
+"id": "1qnU1yLjyIg",
+"title": "Alpe d'Huez Record Smashed — Tour de France 2026 Stage 19",
+"published": "2026-07-24",
+"line": "Pogačar attacks at the foot of the Alpe, erases a three-minute deficit rider by rider, and takes the fastest ascent ever recorded.",
+"channel": "The Vault",
+"category": "endurance",
+"classic": true,
+"seconds": 377
+},
+{
+"id": "T3eUNscoInE",
+"title": "Julien Alfred: UNBEATEN Over 200m - Wanda Diamond League",
+"published": "2026-11-30T17:34:56+00:00",
+"channel": "Diamond League",
+"category": "endurance",
+"weight": 1.3,
+"marquee": false,
+"seconds": 484
+},
+{
+"id": "YfaIluepVEs",
+"title": "Best Overtakes of the Season | FIA WEC",
+"published": "2026-12-04T17:00:37+00:00",
+"channel": "FIA WEC",
+"category": "motor",
+"weight": 1.0,
+"marquee": false,
+"seconds": 1324
+},
+{
+"id": "NQlZ2ADavLQ",
+"title": "EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
+"published": "2026-12-06T22:00:49+00:00",
+"channel": "Premier League",
+"category": "team",
+"weight": 0.8,
+"marquee": false,
+"seconds": 217
+},
+{
+"id": "5xakY4jLfYQ",
+"title": "The MOST IMPOSSIBLE Escapes",
+"published": "2026-11-27T13:00:35+00:00",
+"channel": "LoL Esports",
+"category": "mind",
+"weight": 1.0,
+"marquee": false,
+"seconds": 1017
+},
+{
+"id": "HBWn3zu58jo",
+"title": "SPURS at GRIZZLIES | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 8, 2026",
+"published": "2026-12-09T05:40:10+00:00",
+"channel": "NBA",
+"category": "team",
+"weight": 0.7,
+"marquee": false,
+"seconds": 1076
+},
+{
+"id": "aycy4h7hqRc",
+"title": "Montmartre Finale — Tour de France 2026 Stage 21",
+"published": "2026-07-26",
+"line": "Van der Poel attacks over Montmartre with Pogačar and edges Philipsen in a photo finish on the Champs-Élysées, as Pogačar seals a fifth Tour.",
+"channel": "The Vault",
+"category": "endurance",
+"classic": true,
+"seconds": 321
+},
+{
+"id": "Yc2ZOH-1IKU",
+"title": "48 Hours Surfing Munich's Perfect Waves",
+"published": "2026-11-24T15:00:11+00:00",
+"channel": "Red Bull Surfing",
+"category": "adventure",
+"weight": 1.0,
+"marquee": false,
+"seconds": 1008
+},
+{
+"id": "ZhFUEh32RFY",
+"title": "GREATNESS Awaits 🔮 | Argentina v South Africa | HSBC SVNS Cape Town Final | Match Highlights",
+"published": "2026-12-06T16:24:28+00:00",
+"channel": "World Rugby",
+"category": "team",
+"weight": 0.8,
+"marquee": false,
+"seconds": 709
+},
+{
+"id": "AH315a5F8-g",
+"title": "SEASON FINALE! 🎉 Japan takes another win as the 2026 season comes to a close 🇯🇵",
+"published": "2026-11-09T02:10:21+00:00",
+"channel": "World Climbing",
+"category": "adventure",
+"weight": 1.3,
+"marquee": false,
+"seconds": 738
+},
+{
+"id": "GwBga8CmACg",
+"title": "Best Passing Shots of the 2026 US Open",
+"published": "2026-12-06T16:00:18+00:00",
+"channel": "US Open Tennis",
+"category": "team",
+"weight": 0.7,
+"marquee": false,
+"seconds": 513
+},
+{
+"id": "IX7SZfZYnAE",
+"title": "I Tried The Narrowest Slopestyle Snowboard Course Ever Built",
+"published": "2026-11-09T15:00:34+00:00",
+"channel": "Red Bull Snow",
+"category": "adventure",
+"weight": 1.1,
+"marquee": false,
+"seconds": 381
+},
+{
+"id": "-rEujNC_i7E",
+"title": "Starship Flight 13 — First Starlink V3 Deployment",
+"published": "2026-07-24",
+"line": "Starship opens its payload door in space for the first operational time, releasing 20 Starlink V3 satellites before an intact ship splashdown.",
+"channel": "The Vault",
+"category": "space",
+"classic": true,
+"seconds": 678
+},
+{
+"id": "FzcuUvVfatY",
+"title": "MUJU TRAIL GRAND FINALE - FULL HIGHLIGHTS - 2026 GTWS",
+"published": "2026-10-29T18:30:07+00:00",
+"channel": "Golden Trail",
+"category": "endurance",
+"weight": 1.2,
+"marquee": false,
+"seconds": 1476
+}
+],
+"checked": {
+"--kP-0HJGfA": {
+"ok": false,
+"seconds": null,
+"on": "2026-12-10"
+},
+"-Cn3nfEqow0": {
+"ok": true,
+"seconds": 8405
+},
+"-rEujNC_i7E": {
+"ok": true,
+"seconds": 678
+},
+"00HGDLmo5Tk": {
+"ok": true,
+"seconds": 1314
+},
+"079WsamV0ek": {
+"ok": true,
+"seconds": 201
+},
+"1qnU1yLjyIg": {
+"ok": true,
+"seconds": 377
+},
+"31RZ5wU-Fg0": {
+"ok": true,
+"seconds": 1025
+},
+"3_CD4VM_5p8": {
+"ok": true,
+"seconds": 29
+},
+"5xakY4jLfYQ": {
+"ok": true,
+"seconds": 1017
+},
+"6HaHNYjnghE": {
+"ok": true,
+"seconds": 117
+},
+"7H-6k2phHho": {
+"ok": true,
+"seconds": 23
+},
+"8H17RsAP5qU": {
+"ok": true,
+"seconds": 2191
+},
+"8ySMdUIF3cY": {
+"ok": true,
+"seconds": 1270
+},
+"95gIKH_Bk4A": {
+"ok": true,
+"seconds": 5695
+},
+"AH315a5F8-g": {
+"ok": true,
+"seconds": 738
+},
+"AQFrpZaOpcQ": {
+"ok": true,
+"seconds": 13318
+},
+"AeVooWeY9Xg": {
+"ok": true,
+"seconds": 3004
+},
+"BWG_TzvFwxc": {
+"ok": true,
+"seconds": 1097
+},
+"C4NFT-4wFj0": {
+"ok": true,
+"seconds": 35
+},
+"CWYRHB4MX-k": {
+"ok": true,
+"seconds": 1994
+},
+"D9JOjuCW4oM": {
+"ok": true,
+"seconds": 667
+},
+"EqF7uEKWqtk": {
+"ok": true,
+"seconds": 7040
+},
+"EthkNLasUa8": {
+"ok": true,
+"seconds": 1709
+},
+"FIGMNysm6Rw": {
+"ok": true,
+"seconds": 259
+},
+"FRGF77fBAeM": {
+"ok": true,
+"seconds": 408
+},
+"Fj1j7mzKkBA": {
+"ok": true,
+"seconds": 609
+},
+"FzcuUvVfatY": {
+"ok": true,
+"seconds": 1476
+},
+"GwBga8CmACg": {
+"ok": true,
+"seconds": 513
+},
+"HBWn3zu58jo": {
+"ok": true,
+"seconds": 1076
+},
+"HWRfE1iN2Yw": {
+"ok": true,
+"seconds": 1210
+},
+"I2v_ciil6bs": {
+"ok": true,
+"seconds": 1592
+},
+"IX7SZfZYnAE": {
+"ok": true,
+"seconds": 381
+},
+"I_WBO22irzE": {
+"ok": true,
+"seconds": 501
+},
+"Iy6e0njol1o": {
+"ok": true,
+"seconds": 656
+},
+"JC1NPJ8rGKI": {
+"ok": true,
+"seconds": 124
+},
+"JWEPM6uhouY": {
+"ok": true,
+"seconds": 3053
+},
+"JtoS8GCSc8U": {
+"ok": true,
+"seconds": 3666
+},
+"KPHRi98gXcQ": {
+"ok": true,
+"seconds": 345
+},
+"Kzamybou7pQ": {
+"ok": true,
+"seconds": 2761
+},
+"L-JLaKdy2ls": {
+"ok": true,
+"seconds": 456
+},
+"L4lde2qREYU": {
+"ok": true,
+"seconds": 555
+},
+"L_oDPCWbp2c": {
+"ok": true,
+"seconds": 2278
+},
+"LwQMevphh10": {
+"ok": true,
+"seconds": 1989
+},
+"Mg_CGNSa-Hw": {
+"ok": true,
+"seconds": 39
+},
+"NQlZ2ADavLQ": {
+"ok": true,
+"seconds": 217
+},
+"Nasf6zY0hSw": {
+"ok": true,
+"seconds": 246
+},
+"Ph2BmT81trw": {
+"ok": true,
+"seconds": 10174
+},
+"QJFdKoKNn2M": {
+"ok": true,
+"seconds": 10200
+},
+"RBktBAY9efg": {
+"ok": true,
+"seconds": 246
+},
+"RMTq1U8R0tY": {
+"ok": true,
+"seconds": 1314
+},
+"RSo6DcD01k0": {
+"ok": true,
+"seconds": 315
+},
+"Sch06sVImnA": {
+"ok": true,
+"seconds": 41
+},
+"T3eUNscoInE": {
+"ok": true,
+"seconds": 484
+},
+"ULAvBUKaGrs": {
+"ok": true,
+"seconds": 1130
+},
+"VJeIaYXdSMk": {
+"ok": true,
+"seconds": 1134
+},
+"X0NUtYff9Xc": {
+"ok": true,
+"seconds": 10582
+},
+"XFXKAYDZ2ZQ": {
+"ok": true,
+"seconds": 2167
+},
+"XMgVNOQh8nU": {
+"ok": true,
+"seconds": 104
+},
+"YCgviCsxedU": {
+"ok": true,
+"seconds": 2678
+},
+"Yc2ZOH-1IKU": {
+"ok": true,
+"seconds": 1008
+},
+"YfaIluepVEs": {
+"ok": true,
+"seconds": 1324
+},
+"ZC2PMJxeo1U": {
+"ok": true,
+"seconds": 582
+},
+"ZRTNHDd0gL8": {
+"ok": true,
+"seconds": 1061
+},
+"ZhFUEh32RFY": {
+"ok": true,
+"seconds": 709
+},
+"_M6pWZGMW1I": {
+"ok": true,
+"seconds": null
+},
+"_vRuJsf49Zo": {
+"ok": true,
+"seconds": 120
+},
+"a0I3TkhThjI": {
+"ok": true,
+"seconds": 3217
+},
+"aJrUCvqAw_U": {
+"ok": true,
+"seconds": 1092
+},
+"aPbqp4PSNwE": {
+"ok": true,
+"seconds": 547
+},
+"aycy4h7hqRc": {
+"ok": true,
+"seconds": 321
+},
+"cirEMpN1Qyw": {
+"ok": true,
+"seconds": 1100
+},
+"cyjPNwHUqHs": {
+"ok": true,
+"seconds": 35
+},
+"eTd0sdXRFqQ": {
+"ok": true,
+"seconds": 0
+},
+"f1v-L6vhfig": {
+"ok": true,
+"seconds": 3413
+},
+"fVYbmBS8ws4": {
+"ok": true,
+"seconds": 234
+},
+"frzHHsMICpc": {
+"ok": true,
+"seconds": 1051
+},
+"fsGXnwySQYU": {
+"ok": true,
+"seconds": 63
+},
+"hI9HQfCAw64": {
+"ok": true,
+"seconds": 208
+},
+"jspDW18pYfw": {
+"ok": true,
+"seconds": 887
+},
+"k-XgKRJUEgQ": {
+"ok": true,
+"seconds": null
+},
+"lvbukcgWkbE": {
+"ok": true,
+"seconds": 1136
+},
+"mVvT1GQS7ps": {
+"ok": true,
+"seconds": 142
+},
+"nkuJndB2Ofk": {
+"ok": true,
+"seconds": 2852
+},
+"o3W28o7jLYo": {
+"ok": true,
+"seconds": null
+},
+"oPgE-ECuJEs": {
+"ok": true,
+"seconds": 3704
+},
+"oWR4rSmVrMQ": {
+"ok": true,
+"seconds": 1012
+},
+"osHovW5ESas": {
+"ok": true,
+"seconds": 434
+},
+"p60kliiJUTs": {
+"ok": true,
+"seconds": 2672
+},
+"qY5SdQa7-jA": {
+"ok": true,
+"seconds": null,
+"on": "2026-12-10"
+},
+"rfiXcucN-2E": {
+"ok": true,
+"seconds": 875
+},
+"sIq6oUCDlao": {
+"ok": true,
+"seconds": null
+},
+"sdqmf-ZuWJ4": {
+"ok": true,
+"seconds": 2901
+},
+"t88oAZbdtX8": {
+"ok": true,
+"seconds": 834
+},
+"tanMSD59hc8": {
+"ok": true,
+"seconds": 763
+},
+"tkeRkQnlxaw": {
+"ok": true,
+"seconds": 1181
+},
+"vFKyjgVu0iY": {
+"ok": true,
+"seconds": 22
+},
+"vmFMXk3WQow": {
+"ok": true,
+"seconds": 51
+},
+"w9xtbZNj6zc": {
+"ok": true,
+"seconds": 221
+},
+"xXT-pgJvN9s": {
+"ok": true,
+"seconds": 2197
+},
+"y1bfNXFB3EY": {
+"ok": true,
+"seconds": 1261
+},
+"y955YN5yufw": {
+"ok": true,
+"seconds": 369
+},
+"zIvZyadeaPI": {
+"ok": true,
+"seconds": 2107
+}
+}
+}

@@ -1,0 +1,28 @@
+# Reprograms The Channel every hour. No AI, no secrets, no cost (public repo).
+# Publishes to its own one-commit `reel` branch, so main's history stays readable and
+# this never collides with work being pushed to main.
+name: reel
+on:
+  schedule: [{cron: "17 * * * *"}]
+  workflow_dispatch:
+  push: {branches: [main], paths: [reel.yaml, highlights.py, vault.yaml]}
+permissions: {contents: write}
+concurrency: {group: reel, cancel-in-progress: false}
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pyyaml
+      - run: |
+          curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/reel/reel.json" --retry 4 --retry-all-errors -o prev.json || cp docs/reel.json prev.json
+          python3 highlights.py --prev prev.json --out reel.json
+      # no reel.json means highlights.py declined to publish (YouTube throttling): keep the last one
+      - if: hashFiles('reel.json') != ''
+        run: |
+          mkdir out && cp reel.json out/ && cd out
+          git init -q -b reel
+          git config user.name "reel bot" && git config user.email "reel@users.noreply.github.com"
+          git add reel.json && git commit -qm "reel $(date -u +%FT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" reel

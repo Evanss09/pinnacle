@@ -85,6 +85,52 @@
   :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   .thumb:focus-visible{outline-offset:-3px}
 
+
+  /* THE CHANNEL: the player owns the first screen; the running order rides beside it */
+  .tv{display:grid;gap:18px;margin-bottom:clamp(36px,4.5vw,60px)}
+  .tv>*{min-width:0}
+  .screen{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .screen iframe,.screen #player{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .unmute{
+    position:absolute;left:16px;top:16px;z-index:3;border:0;border-radius:9px;padding:11px 18px;cursor:pointer;
+    font:700 15px/1 -apple-system,BlinkMacSystemFont,sans-serif;background:var(--accent);color:#151004;
+    box-shadow:0 4px 24px rgba(0,0,0,.6)
+  }
+  .offair{position:absolute;inset:0;z-index:2;display:grid;place-items:center;text-align:center;padding:24px;background:#0a0a10;color:var(--dim)}
+  [hidden]{display:none!important}
+  .onair{display:flex;gap:8px 20px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-top:14px}
+  .onair .what{flex:1 1 320px;min-width:0}
+  .onair .kicker{font-size:13px;color:#a9a9b4;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .onair .kicker b{color:var(--accent);text-transform:capitalize}
+  .onair h1{font-family:var(--display);font-weight:700;font-size:clamp(23px,2.5vw,36px);line-height:1.1;margin-top:3px;text-wrap:balance;overflow-wrap:anywhere}
+  .tvbtns{display:flex;gap:8px;flex-wrap:wrap}
+  .tvbtn,.chip{
+    border:1px solid #363645;background:var(--panel-2);color:var(--fg);border-radius:9px;cursor:pointer;
+    font:600 14px/1 -apple-system,BlinkMacSystemFont,sans-serif;padding:0 14px;min-height:42px
+  }
+  .tvbtn:hover,.chip:hover{border-color:var(--accent)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;align-items:center}
+  .chips .lbl{color:#a9a9b4;font-size:13px;margin-right:2px}
+  .chip{min-height:36px;border-radius:18px;text-transform:capitalize;font-size:13.5px}
+  .chip[aria-pressed=false]{color:#8a8a97;background:none;text-decoration:line-through}
+  .queue{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .queue .qh{display:flex;justify-content:space-between;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line);font-size:13px;color:#a9a9b4}
+  .queue .qh b{color:var(--fg);font-size:15px}
+  .queue .qh .stale{color:var(--accent)}
+  .qlist{overflow-y:auto;max-height:430px}
+  .qi{display:grid;grid-template-columns:112px 1fr;gap:12px;width:100%;text-align:left;border:0;background:none;color:inherit;font:inherit;padding:9px 14px;cursor:pointer}
+  .qi:hover{background:var(--panel-2)}
+  .qi img{width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#000;display:block}
+  .qi .qt{font-size:14px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+  .qi .qs{font-size:12.5px;color:#a9a9b4;margin-top:3px}
+  @media (min-width:1080px){
+    .tv{grid-template-columns:minmax(0,1fr) 360px}
+    .qwrap{position:relative}
+    .queue{position:absolute;inset:0}
+    .qlist{max-height:none;flex:1}
+  }
+  @media (max-width:640px){.qlist{max-height:330px}}
+
   /* ON NOW: live card(s) left, vault rail right on wide screens */
   #on-now-body{display:grid;gap:22px}
   @media (min-width:1100px){
@@ -189,16 +235,6 @@
   @keyframes flash-pulse{50%{border-color:var(--accent);box-shadow:0 0 0 2px rgba(232,180,79,.35)}}
   .vcard.flash{animation:flash-pulse .7s ease-in-out 3}
 
-  /* entrance: one staggered rise on load */
-  @media (prefers-reduced-motion:no-preference){
-    header, main > *{animation:rise .55s cubic-bezier(.2,.7,.3,1) both}
-    main > *:nth-child(1){animation-delay:.05s}
-    main > *:nth-child(2){animation-delay:.1s}
-    main > *:nth-child(3){animation-delay:.15s}
-    main > *:nth-child(4){animation-delay:.2s}
-    main > *:nth-child(5){animation-delay:.25s}
-  }
-  @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){
     .live-dot{animation:none}
     .vcard.flash{animation:none;border-color:var(--accent)}
@@ -212,14 +248,37 @@
 <body>
 <header>
   <div class="wordmark">PINNACLE</div>
-  <div class="tagline">Only the pinnacle. Most days: silence.</div>
+  <div class="tagline">Always on. Only the pinnacle.</div>
 </header>
 
 <main>
+  <div class="tv" id="tv">
+    <div>
+      <div class="screen" id="screen">
+        <div id="player"></div>
+        <div class="offair" id="offair">Tuning in…</div>
+        <button class="unmute" id="unmute" hidden>🔇 Turn on sound</button>
+      </div>
+      <div class="onair">
+        <div class="what"><div class="kicker" id="kicker"></div><h1 id="title"></h1></div>
+        <div class="tvbtns">
+          <button class="tvbtn" id="prev">Back</button>
+          <button class="tvbtn" id="skip">Skip</button>
+          <button class="tvbtn" id="full">Full screen</button>
+          <button class="tvbtn" id="nope">Not this clip</button>
+          <button class="tvbtn" id="ban">Never show this source</button>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="qwrap"><aside class="queue" aria-label="Coming up">
+      <div class="qh"><b>Coming up</b><span id="qmeta"></span></div>
+      <div class="qlist" id="qlist"></div>
+    </aside></div>
+  </div>
   <section id="on-now" hidden><h2>On Now</h2><div id="on-now-body"></div></section>
-  <section id="next-up-hero" hidden><h2>Next Up</h2><div id="hero-body"></div></section>
   <div class="lists">
-    <section><h2>Up Next — 7 Days</h2><div id="up-next-body"></div></section>
+    <section id="calendar"><h2>On the Calendar</h2><div id="up-next-body"></div></section>
     <section id="just-ended" hidden><h2>Just Ended</h2><div id="just-ended-body"></div></section>
   </div>
   <section><h2>The Vault</h2><div class="grid" id="vault-body"></div></section>
@@ -297,13 +356,11 @@ function watchButton(ev){
 function renderOnNow(now){
   const live = timed.filter(e => e.tier === "locked" && e.start <= now && now <= e.end);
   const onNow = document.getElementById("on-now");
-  const hero = document.getElementById("next-up-hero");
   const body = document.getElementById("on-now-body");
-  const heroBody = document.getElementById("hero-body");
-  body.replaceChildren(); heroBody.replaceChildren();
+  body.replaceChildren();
 
   if (live.length){
-    onNow.hidden = false; hero.hidden = true;
+    onNow.hidden = false;
     const stack = el("div", {class:"live-stack"});
     for (const ev of live){
       const card = el("div", {class:"card live-card"},
@@ -332,27 +389,7 @@ function renderOnNow(now){
     return;
   }
 
-  // Nothing live → countdown to the next locked event + a Vault pick, side by side on desktop
-  onNow.hidden = true; hero.hidden = false;
-  const next = timed.find(e => e.tier === "locked" && e.start > now);
-  const nextWrap = el("div", {class:"hero-next"});
-  if (next){
-    nextWrap.append(el("div", {class:"card"},
-      el("h3", {}, dotEl(next.watchability), ...withArrows(next.name)),
-      el("div", {class:"why"}, next.why),
-      el("div", {class:"count-label"}, "Starts in"),
-      el("div", {class:"big-count countdown", "data-target":next.start, html:countdownHTML(next.start - now)}),
-      el("div", {class:"meta quiet"}, fmtLocal.format(new Date(next.start))),
-      watchButton(next)));
-  } else {
-    nextWrap.append(el("div", {class:"card quiet"}, "Silence. Nothing qualifies right now."));
-  }
-  heroBody.append(nextWrap);
-  if (DATA.vault.length){
-    heroBody.append(el("div", {class:"hero-vault"},
-      el("div", {class:"vlead"}, "From the Vault"),
-      vaultCard(dailyPick(now), true)));
-  }
+  onNow.hidden = true;
 }
 
 /* Deterministic fresh-weighted daily pick — pure function of the UTC day number,
@@ -413,13 +450,8 @@ function renderUpNext(now){
   const body = document.getElementById("up-next-body");
   body.replaceChildren();
   const week = timed.filter(e => e.start > now && e.start <= now + 7 * DAY);
-  if (!week.length){
-    const next = timed.find(e => e.tier === "locked" && e.start > now);
-    body.append(el("div", {class:"quiet"},
-      next ? `Silence for the next 7 days. Next: ${next.name} — ${fmtDay.format(new Date(next.start))} (${Math.ceil((next.start - now) / DAY)} days).`
-           : "Silence. Nothing qualifies."));
-    return;
-  }
+  // Hidden rather than "nothing on": the calendar is only as current as its last refresh.
+  document.getElementById("calendar").hidden = !week.length;
   for (const ev of week){
     const name = el("span", {class:"name"}, dotEl(ev.watchability), ...withArrows(ev.name));
     if (ev.tier === "radar") name.append(el("span", {class:"radar-badge"}, "RADAR"));
@@ -437,13 +469,8 @@ function vaultCard(v, featured = false){
   const card = el("div", featured ? {class:"vcard featured", "data-vid":v.id} : {class:"vcard", id:"vault-" + v.id});
   const btn = el("button", {class:"thumb", "aria-label":`Play: ${v.title}`});
   btn.append(el("img", {src:`https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg`, alt:"", loading:"lazy"}));
-  btn.addEventListener("click", () => {
-    const f = el("div", {class:"frame", style:"margin:0;border-radius:0"});
-    f.append(el("iframe", {
-      src:`https://www.youtube-nocookie.com/embed/${v.video_id}?autoplay=1&rel=0`,
-      allow:"autoplay; encrypted-media; picture-in-picture", allowfullscreen:""}));
-    btn.replaceWith(f);
-  });
+  btn.addEventListener("click", () => Channel.tune({id:v.video_id, title:v.title, published:v.date,
+    channel:"The Vault", category:v.category, classic:true, tuned:true}));
   const title = el("div", {class:"t"}, v.title);
   if (isFresh(v, NOW())) title.append(el("span", {class:"new-badge"}, "NEW"));
   const meta = el("div", {class:"vmeta"});
@@ -460,8 +487,9 @@ let gridPickId = null;  // the pick currently deduped out of the grid
 function renderVault(){
   const body = document.getElementById("vault-body");
   body.replaceChildren();
-  // the day's featured pick lives in the hero/live rail — skip its grid copy to avoid an instant repeat
-  gridPickId = DATA.vault.length ? dailyPick(NOW()).id : null;
+  // the day's featured pick lives in the live rail — skip its grid copy to avoid an instant repeat
+  const live = !document.getElementById("on-now").hidden;
+  gridPickId = live && DATA.vault.length ? dailyPick(NOW()).id : null;
   for (const v of DATA.vault) if (v.id !== gridPickId) body.append(vaultCard(v));
 }
 
@@ -480,14 +508,211 @@ function render(){
   renderUpNext(now);
   renderJustEnded(now);
   // UTC-day rollover while the page sits open: rebuild the grid around the new pick
-  const pid = DATA.vault.length ? dailyPick(now).id : null;
+  const live = !document.getElementById("on-now").hidden;
+  const pid = live && DATA.vault.length ? dailyPick(now).id : null;
   if (pid !== gridPickId) renderVault();
 }
 
-renderVault();
 render();
+renderVault();
 setInterval(tick, 1000);
 setInterval(render, 60000);
+</script>
+<script>
+/* THE CHANNEL. An endless, self-refreshing running order on one YouTube player.
+   reel.json comes from highlights.py (hourly, GitHub Actions, published on the `reel` branch). */
+const Channel = (() => {
+  const $ = id => document.getElementById(id);
+  const local = /^(localhost|127\.)/.test(location.hostname);
+  const SOURCES = local ? ["reel.json"]
+    : ["https://raw.githubusercontent.com/Evanss09/pinnacle/reel/reel.json", "reel.json"];
+  const store = {
+    get(k, d){ try { return JSON.parse(localStorage.getItem("pinnacle." + k)) ?? d; } catch { return d; } },
+    set(k, v){ try { localStorage.setItem("pinnacle." + k, JSON.stringify(v)); } catch {} },
+  };
+  const listOf = (k) => { const v = store.get(k, []); return Array.isArray(v) ? v : []; };
+  const MAX_PLAY = 30 * 60;              // seconds. Backstop for clips whose length highlights.py couldn't read
+  const CATS = ["space","mind","endurance","adventure","motor","team","strength"];
+  let reel = [], updated = null, queue = [], history = [], now = null;
+  let player = null, ready = false, errors = 0, started = false, coldSkips = 0, lastT = -1, lastMove = 0;
+  let off = new Set(listOf("off")), banned = new Set(listOf("banned")), nope = new Set(listOf("nope"));
+  const broken = new Set();               // refused to play here (region, embedding): skip this session
+  // what already aired, so a reload carries on rather than starting the same show again
+  let seen = listOf("seen");
+  const ok = c => !off.has(c.category) && !banned.has(c.channel) && !broken.has(c.id) && !nope.has(c.id);
+
+  function plan(){
+    const s = new Set(seen), pool = reel.filter(c => ok(c) && (!now || c.id !== now.id));
+    queue = [...pool.filter(c => !s.has(c.id)),
+             ...pool.filter(c => s.has(c.id)).sort((a, b) => seen.indexOf(a.id) - seen.indexOf(b.id))];
+    draw();
+  }
+
+  async function load(){
+    for (const src of SOURCES){
+      try {
+        const r = await fetch(src, {cache:"no-cache"});
+        if (!r.ok) continue;
+        const d = await r.json();
+        if (!Array.isArray(d.clips) || !d.clips.length) continue;
+        if (updated && Date.parse(d.updated) < updated) continue;   // never swap in an older copy
+        reel = d.clips; updated = Date.parse(d.updated);
+        plan();
+        if (!now && ready) next();
+        return;
+      } catch {}
+    }
+    if (!reel.length) offAir("Couldn't load the running order. Trying again shortly.");
+  }
+
+  function offAir(msg){ $("offair").textContent = msg; $("offair").hidden = false; }
+
+  let retry = 0;
+  function play(c){
+    clearTimeout(retry);
+    lastT = -1; lastMove = Date.now();
+    now = c;
+    $("offair").hidden = true;
+    player.loadVideoById(c.id);
+    plan();
+  }
+  // counted as seen when it leaves the screen, so a reload resumes the clip that was on
+  function aired(c){ seen = seen.filter(x => x !== c.id); seen.push(c.id); seen = seen.slice(-300); store.set("seen", seen); }
+  function next(){
+    if (now) aired(now);
+    plan();
+    if (!queue.length){
+      if (now && ok(now)) return player.seekTo(0);        // only one clip left: loop it
+      now = null; player.stopVideo();
+      if (broken.size){                                   // refusals emptied it, not the switches
+        broken.clear(); plan(); offAir("No signal. Retrying in a minute."); retry = setTimeout(next, 60000); return;
+      }
+      draw();
+      return offAir(reel.length ? "Everything is switched off. Turn a sport back on below." : "Tuning in…");
+    }
+    if (now){ history.push(now); history = history.slice(-50); }
+    play(queue[0]);
+  }
+  function back(){ const c = history.pop(); if (c) play(c); else if (ready) player.seekTo(0); }
+
+  const ago = c => {
+    if (c.classic) return String(c.published).slice(0, 4);
+    const h = (Date.now() - Date.parse(c.published)) / 36e5;
+    return h < 1 ? "just in" : h < 24 ? `${Math.floor(h)}h ago` : h < 48 ? "yesterday" : `${Math.floor(h / 24)}d ago`;
+  };
+  const len = c => c.seconds ? `${Math.floor(c.seconds / 60)}:${String(c.seconds % 60).padStart(2, "0")}` : "";
+
+  function draw(){
+    $("kicker").replaceChildren(); 
+    if (now){
+      $("kicker").append(el("b", {}, now.classic ? "From the vault" : now.category), el("span", {}, now.channel), el("span", {}, ago(now)));
+    }
+    $("title").textContent = now ? now.title : "";
+    document.title = now ? `${now.title} · PINNACLE` : "PINNACLE";
+    $("ban").hidden = !now || !!now.classic;
+    $("qlist").replaceChildren(...queue.slice(0, 40).map(c => {
+      const b = el("button", {class:"qi"},
+        el("img", {src:`https://i.ytimg.com/vi/${c.id}/mqdefault.jpg`, alt:"", loading:"lazy"}),
+        el("span", {}, el("div", {class:"qt"}, c.title),
+          el("div", {class:"qs"}, [c.channel, ago(c), len(c)].filter(Boolean).join(" · "))));
+      b.addEventListener("click", () => { if (!ready) return; if (now){ aired(now); history.push(now); } play(c); });
+      return b;
+    }));
+    meta(); chips();
+  }
+  function meta(){
+    if (!updated) return;
+    const m = Math.max(0, Math.round((Date.now() - updated) / 6e4));
+    $("qmeta").textContent = "Updated " + (m < 60 ? `${m}m ago` : m < 2880 ? `${Math.round(m / 60)}h ago` : `${Math.round(m / 1440)} days ago`);
+    $("qmeta").className = m > 720 ? "stale" : "";        // the hourly job has gone quiet: say so
+  }
+  function chips(){
+    const focus = document.activeElement?.dataset?.cat;
+    const kids = [el("span", {class:"lbl"}, "Showing")];
+    for (const cat of CATS){
+      const b = el("button", {class:"chip", "data-cat":cat, "aria-pressed":String(!off.has(cat))}, cat);
+      b.addEventListener("click", () => {
+        off.has(cat) ? off.delete(cat) : off.add(cat);
+        store.set("off", [...off]); plan();
+        if (ready && (!now || !ok(now))) next();
+      });
+      kids.push(b);
+    }
+    if (banned.size){
+      const b = el("button", {class:"chip"}, `Bring back ${banned.size} hidden`);
+      b.addEventListener("click", () => { banned.clear(); store.set("banned", []); plan(); if (ready && !now) next(); });
+      kids.push(b);
+    }
+    $("chips").replaceChildren(...kids);
+    if (focus) $("chips").querySelector(`[data-cat="${focus}"]`)?.focus();
+  }
+
+  window.onYouTubeIframeAPIReady = () => {
+    player = new YT.Player("player", {
+      width:"100%", height:"100%",
+      playerVars:{autoplay:1, mute:1, playsinline:1, rel:0, iv_load_policy:3, origin:location.origin},
+      events:{
+        onReady(){ ready = true; player.mute(); $("unmute").hidden = false; if (reel.length) next(); },
+        onStateChange(e){
+          if (e.data === YT.PlayerState.ENDED) return next();
+          if (e.data === YT.PlayerState.PLAYING){
+            errors = 0; started = true;
+            const d = player.getDuration(), id = player.getVideoData?.().video_id;
+            if (now && id === now.id && ((d > MAX_PLAY && !now.tuned) || player.getVideoData().isLive)){ broken.add(id); next(); }
+          }
+        },
+        onError(){
+          if (now) broken.add(now.id);
+          // several refusals running is the network, not the clips: wait it out
+          if (++errors >= 6){ errors = 0; broken.clear(); offAir("No signal. Retrying in a minute."); retry = setTimeout(next, 60000); return; }
+          retry = setTimeout(next, 600);
+        },
+      },
+    });
+  };
+
+  // Keeps it always on: if the picture hasn't moved for 45s, go to the next clip. That covers stuck
+  // loads, streams that haven't started, and waking from sleep. Paused (2) is Brad's choice, so it is left
+  // alone; and after three dead clips on a fresh page the browser is probably waiting for his click.
+  setInterval(() => {
+    if (!ready || !now || document.hidden || !$("offair").hidden){ lastMove = Date.now(); return; }
+    const t = player.getCurrentTime() || 0;
+    if (t !== lastT || player.getPlayerState() === YT.PlayerState.PAUSED || (!started && coldSkips >= 3)){ lastT = t; lastMove = Date.now(); }
+    else if (Date.now() - lastMove > 45000){ if (!started) coldSkips++; next(); }
+    $("unmute").hidden = !player.isMuted();
+  }, 2000);
+  setInterval(meta, 30000);
+  setInterval(load, 10 * 60000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - (updated || 0) > 36e5) load(); });
+
+  $("unmute").addEventListener("click", () => { player.unMute(); player.setVolume(100); player.playVideo(); $("unmute").hidden = true; });
+  $("skip").addEventListener("click", () => ready && next());
+  $("prev").addEventListener("click", () => ready && back());
+  $("full").addEventListener("click", () => {
+    const s = $("screen"), f = s.requestFullscreen || s.webkitRequestFullscreen;
+    document.fullscreenElement ? document.exitFullscreen() : f && f.call(s);
+  });
+  $("ban").addEventListener("click", () => {
+    if (!now) return;
+    banned.add(now.channel); store.set("banned", [...banned]); plan(); next();
+  });
+
+  $("nope").addEventListener("click", () => {
+    if (!ready || !now) return;
+    nope.add(now.id); store.set("nope", [...nope].slice(-500)); next();
+  });
+
+  load();
+  (function loadApi(){
+    const tag = document.createElement("script");
+    tag.src = "https://www.youtube.com/iframe_api";
+    tag.onerror = () => { tag.remove(); offAir("YouTube is unreachable. Retrying."); setTimeout(loadApi, 30000); };
+    document.head.append(tag);
+  })();
+  return {
+    // a Vault click plays on the channel itself, which then carries on by itself
+    tune(c){ if (!ready) return; if (now){ aired(now); history.push(now); } play(c); $("tv").scrollIntoView({behavior:"smooth"}); }, get state(){ return {now, queue, reel, ready, player, broken}; }};
+})();
 </script>
 </body>
 </html>

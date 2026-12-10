@@ -1,0 +1,81 @@
+# THE CHANNEL — what highlights.py is allowed to put on air.
+#
+# One entry per YouTube channel. A video airs only if its title matches `want`, does not match
+# `skip` (or the global skip list below), is not a Short, is embeddable, and is short enough.
+#   weight   higher = airs earlier and for longer (Brad's taste: space / mind / endurance up)
+#   max_age  days a clip stays in rotation. Set by how often the sport happens, not by taste.
+#   marquee  rare and spectacular: gets a regular slot however old, instead of sinking by age
+#   cap      most clips this channel may hold in the rotation at once
+# Poker, boxing and UFC are absent ON PURPOSE (Brad, 2026-08-31 and again 2026-12-09).
+# Adding a channel: paste its UC id, run `.venv/bin/python highlights.py`, read what it prints.
+
+defaults: {marquee: false, weight: 1.0, max_age: 10, cap: 3}
+max_minutes: 25
+min_seconds: 45
+
+# Never air, whichever channel it is on. Talk is the enemy: this is a highlights channel.
+skip_always: >-
+  poker|wsop|\bufc\b|boxing|\bmma\b|podcast|press (room|conference)|media (day|call)|preview|interview|
+  trailer|teaser|\bvlog\b|embedded|behind the scenes|beyond the grid|how to|tips|reacts?\b|reaction|
+  q&a|explained|trivia|quiz|talk show|sit-down|meet the|ticket|unboxing|giveaway|^live\b|\blive:|
+  \blive stream|live video|live (high-definition )?views|watch party|countdown to|no commentary|video contest|
+  route (preview|reveal)|\bgala\b|announcement|full (match|race|replay|broadcast|session|fight)|match replay|
+  full (men's|women's)|condensed match|episode \d|\bep\.? ?\d|e\d+:|rumou?r|transfer (window|news|tuesday)|roster|fantasy|bracket|
+  starship update|this week in|summary|flame trench|post show|analysis|masterclass in|rewind|through the radio|
+  rising stars|crazy season|moments & memories|next gen atp|esports world|questionnaire|ultimate guide|\[es\]|\[ru\]|\[pt\]|résumé|bande.annonce|merch|sponsor|hall of fame|coaching
+
+channels:
+  # ---- mind
+  - {name: agadmator,        id: UCL5YbN5WLFD8dLIegT5QAbA, category: mind, weight: 1.6, max_age: 6, cap: 4, want: "champion|candidates|\\|\\| *(game|world|fide|magnus)|magnus|gukesh|classic|olympiad|norway|tata"}
+  - {name: GothamChess,      id: UCQHX6ViZmPsWiYSFAyS0a3Q, category: mind, weight: 1.3, max_age: 6, cap: 2, want: "world (chess )?championship|candidates|magnus|he won|olympiad"}
+  - {name: FIDE,             id: UC9B47GnzCRFHTT1BIBWvStQ, category: mind, weight: 1.2, cap: 2, want: "highlight|recap|best moments"}
+  - {name: LoL Esports,      id: UCvqRdlKsE5Q8mf8YXbdIJLw, category: mind, max_age: 30, cap: 2, want: "final|highlight|moments|impossible|best"}
+  - {name: Dota 2,           id: UCTQKT5QqO3h7y32G8VzuySQ, category: mind, max_age: 60, cap: 1, want: "highlight|recap"}
+  # ---- space
+  - {name: SpaceX,           id: UCtI0Hodo5o5dUb67FeUjDeA, category: space, marquee: true, weight: 1.6, max_age: 120, cap: 4, want: "."}
+  - {name: Everyday Astronaut, id: UC6uKrU_WqJ1R2HMTY3LIx5Q, category: space, marquee: true, weight: 1.5, max_age: 60, cap: 4, want: "4k|slow mo|super ?cut|catch|launch"}
+  - {name: NASA,             id: UCLA_DiR1FfKNvjuUpBHmylQ, category: space, weight: 1.4, max_age: 30, cap: 3, want: "launch|land|first|images|crew|artemis|highlight|mission|moon|mars"}
+  - {name: NASASpaceflight,  id: UCSUu1lih2RifWkKtDOJdsBA, category: space, weight: 1.3, max_age: 10, cap: 3, want: "launch|flight|static fire|catch|lands?|booster|starship"}
+  - {name: Blue Origin,      id: UCVxTHEKKLxNjGcvVaZindlg, category: space, weight: 1.2, max_age: 45, cap: 2, want: "launch|new glenn|landing|blue moon|mission highlights"}
+  # ---- endurance
+  - {name: HYROX,            id: UCr7h-eYgYlWtwaxD7Fb55cw, category: endurance, weight: 1.6, max_age: 30, cap: 4, want: "highlight|elite|world record"}
+  - {name: World Aquatics,   id: UCZko_COpTM4_d2kPrxZfzFg, category: endurance, weight: 1.3, max_age: 14, cap: 3, want: "record|final|metre|\\d+m |last night|masterclass|gold|highlight", skip: "water polo is back"}
+  - {name: World Athletics,  id: UCQk7fWv15ChjMJLCRVmtApw, category: endurance, weight: 1.4, max_age: 30, cap: 3, want: "final|highlight|record"}
+  - {name: Diamond League,   id: UC6PZm2HZT3uOL1Z9F203K4g, category: endurance, weight: 1.3, max_age: 30, cap: 3, want: "highlight|final|record|unbeaten|best"}
+  - {name: IRONMAN,          id: UCUlPrWg9Ef-IGsKRfDCPPew, category: endurance, weight: 1.3, max_age: 30, cap: 2, want: "highlight|recap|world championship", skip: "camera"}
+  - {name: UTMB,             id: UCqpMa9xCkOZyWzscupX8Zcw, category: endurance, weight: 1.2, max_age: 120, cap: 2, want: "90 secondes|90 seconds|highlight|recap"}
+  - {name: Golden Trail,     id: UC8szqVDJF60HueoqJrD50qw, category: endurance, weight: 1.2, max_age: 45, cap: 2, want: "highlight|recap"}
+  - {name: UCI,              id: UCloqTh1nPpW13LCntQglS-Q, category: endurance, weight: 1.1, max_age: 21, cap: 3, want: "highlight|recap|final"}
+  - {name: Sydney Marathon,  id: UC6342odnvCRnzMlx5BVBHiA, category: endurance, max_age: 60, cap: 1, want: "race recap|highlight", skip: "mini"}
+  # ---- adventure
+  - {name: WSL,              id: UChuLeaTGRcfzo0UjL-2qSbQ, category: adventure, weight: 1.3, max_age: 14, cap: 3, want: "highlight|catch up|final|best wave|perfect 10"}
+  - {name: World Climbing,   id: UC2MGuhIaOP6YLpUx106kTQw, category: adventure, weight: 1.3, max_age: 60, cap: 3, want: "final|highlight|record|crown|gold|unreal|top", skip: "qualif|para "}
+  - {name: Big Wave Challenge, id: UCOwrsE5h80WeJOIenrmYwyA, category: adventure, weight: 1.1, max_age: 30, cap: 2, want: "entry"}
+  - {name: Red Bull Snow,    id: UCTtEhdlWz5erVK734-Gn0VQ, category: adventure, weight: 1.1, max_age: 60, cap: 2, want: "."}
+  - {name: Red Bull Surfing, id: UC--3c8RqSfAqYBdDjIG3UNA, category: adventure, max_age: 45, cap: 1, want: "."}
+  - {name: Cliff Diving,     id: UC11eiKLw3kKczfPur0iVFvg, category: adventure, max_age: 60, cap: 1, want: "."}
+  - {name: SailGP,           id: UC8Z3si9YuOzrJN-4dVpW5Jw, category: adventure, max_age: 14, cap: 1, want: "highlight|start that|flowmotion|final"}
+  # ---- motor
+  - {name: Formula 1,        id: UCB_qr75-ydFVKSF9Dmo6izg, category: motor, weight: 1.2, max_age: 10, cap: 4, want: "highlight|overtak|grand prix|best|onboard|pole"}
+  - {name: MotoGP,           id: UC8pYaQzbBBXg9GIOHRvTmDQ, category: motor, max_age: 14, cap: 2, want: "highlight|best of|overtake|onboard|last lap"}
+  - {name: WRC,              id: UC5G6kTnHXDz0WIBC2VGBOqg, category: motor, max_age: 30, cap: 2, want: "highlight|onboard|best"}
+  - {name: FIA WEC,          id: UCwU7U7PiarcJKLjDJTnANjw, category: motor, max_age: 14, cap: 2, want: "highlight|best|battle"}
+  - {name: Le Mans,          id: UCcidF1lygZPegIz7kgX8COw, category: motor, max_age: 45, cap: 1, want: "best of|highlight"}
+  - {name: Isle of Man TT,   id: UCMuZWi5NewtOTyJp4F2xl9Q, category: motor, max_age: 60, cap: 2, want: "highlight|round up|on.?bike|lap record"}
+  # ---- team
+  - {name: NHL,              id: UCqFMzb-4AUf6WAIbl132QKA, category: team, weight: 0.7, max_age: 4, cap: 3, want: "stanley cup|playoff|final|best|top|game 7"}
+  - {name: NBA,              id: UCWJ2lWNubArHWmf3FIHbfcQ, category: team, weight: 0.7, max_age: 4, cap: 2, want: "nightly recap|final|highlights"}
+  - {name: NFL,              id: UCDVYQ4Zhbm3S2dlz7P1GBDg, category: team, weight: 0.7, max_age: 5, cap: 2, want: "highlights|every touchdown|top plays"}
+  - {name: MLB,              id: UCoLrcjPV5PbUrUyXq5mjc_A, category: team, max_age: 5, cap: 2, want: "highlights|top plays|world series"}
+  - {name: FIFA,             id: UCpcTrCXblq78GZrTUTLWeBw, category: team, weight: 0.7, max_age: 5, cap: 2, want: "^highlights", skip: "2026 world cup"}
+  - {name: UEFA,             id: UCyGa1YEx9ST66rYrJTGIKOw, category: team, weight: 0.8, max_age: 5, cap: 2, want: "highlights", skip: "classic"}
+  - {name: Premier League,   id: UCG5qGWdu8nIRZqJ_GgDwQ-w, category: team, weight: 0.8, max_age: 7, cap: 1, want: "every goal|highlights"}
+  - {name: World Rugby,      id: UCE28rwYoaV7jvU6GVzdu_GQ, category: team, weight: 0.8, max_age: 7, cap: 1, want: "recap|highlights"}
+  - {name: ATP Tour,         id: UCY_5h5zaSwN7Or4kIJDYNXA, category: team, weight: 0.6, max_age: 5, cap: 2, want: "highlights"}
+  - {name: WTA,              id: UCaBIVVpHjq6j3tSyxwTE-8Q, category: team, weight: 0.6, max_age: 5, cap: 1, want: "highlights"}
+  - {name: Wimbledon,        id: UCNa8NxMgSm7m4Ii9d4QGk1Q, category: team, max_age: 21, cap: 1, want: "final|highlights"}
+  - {name: US Open Tennis,   id: UCXbboag48Qlr78zzz6SkzkQ, category: team, weight: 0.7, max_age: 21, cap: 1, want: "best|highlights"}
+  - {name: Australian Open,  id: UCeTKJSW1NTAkf27nNmjWt5A, category: team, weight: 0.6, max_age: 7, cap: 1, want: "highlights"}
+  # ---- strength
+  - {name: World's Strongest Man, id: UCqGFhknj_Sv0yIW60Qn0FlQ, category: strength, weight: 0.9, max_age: 30, cap: 2, want: "2026 world|2027 world|final"}
+  - {name: Olympics,         id: UCTl3QQTvqHFjurroKxexy2Q, category: strength, weight: 0.8, max_age: 14, cap: 2, want: "final|gold|record"}
