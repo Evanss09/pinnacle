@@ -7,399 +7,6 @@ X-WR-CALNAME:Pinnacle — Radar
 X-WR-TIMEZONE:UTC
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:starship-flight-14@pinnacle
-DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260802
-SUMMARY:🟡 RADAR: SpaceX Starship Flight 14 — First Orbital Test (Ship 
- Catch Attempt)
-DESCRIPTION:🟢 Third Block 3 flight and the program's first orbital Stars
- hip test — a multi-hour/multi-day orbital profile\, first Starlink V3 de
- ployment to operational orbit\, and an attempted tower catch of the ship. 
- Pad B\, Starbase\, Texas. Date/time unannounced\; refresh runs lock it onc
- e SpaceX sets a launch window.\nFree: SpaceX webcast on X\; live coverage 
- on NASASpaceflight / Everyday Astronaut\nhttps://www.spacex.com/vehicles/s
- tarship/\nWindow: Aug-Sep 2026 (NET ranges Aug 28–mid Sep 2026\, unannou
- nced)
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:SPACE
-URL:https://www.spacex.com/vehicles/starship/
-END:VEVENT
-BEGIN:VEVENT
-UID:blue-moon-mk1-pathfinder@pinnacle
-DTSTAMP:20260901T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:🟡 RADAR: Blue Origin Blue Moon MK1 'Endurance' — First Lunar L
- anding Attempt
-DESCRIPTION:🟢 Blue Origin's first Moon landing attempt — largest lande
- r since Apollo\, BE-7 cryogenic propulsion\, precision landing near lunar 
- South Pole with NASA SCALPSS. New Glenn from Cape Canaveral LC-36.\nFree: 
- Blue Origin webcast (blueorigin.com) and YouTube\nhttps://www.blueorigin.c
- om/blue-moon\nWindow: Sep-Dec 2026 (NET fall 2026\, no date announced)
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:SPACE
-URL:https://www.blueorigin.com/blue-moon
-END:VEVENT
-BEGIN:VEVENT
-UID:chess-olympiad-2026-final-round@pinnacle
-DTSTAMP:20260901T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:🟡 RADAR: 46th Chess Olympiad — Final Round (Samarkand)
-DESCRIPTION:🟢 The decisive final round of chess's biggest team event —
-  every federation's best boards\, gold decided on tiebreaks as often as no
- t. Samarkand\, Uzbekistan\, Sep 15-28\; final round expected Sep 28\, time
- s TBA.\nFree: FIDE YouTube official broadcast + Chess.com coverage — fre
- e (verify at lock time)\nhttps://en.wikipedia.org/wiki/46th_Chess_Olympiad
- \nWindow: Sep 2026\nBiennial
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:MIND
-URL:https://en.wikipedia.org/wiki/46th_Chess_Olympiad
-END:VEVENT
-BEGIN:VEVENT
-UID:crew-13@pinnacle
-DTSTAMP:20260901T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:🟡 RADAR: NASA/SpaceX Crew-13 Launch to ISS
-DESCRIPTION:🟢 Crewed Dragon rotation — Watkins (commander)\, Delaney\,
-  Kutryk (CSA)\, Teteryatnikov (Roscosmos) to Expedition 75/76\; NASA targe
- ts Sep 12\, launch time TBA. Cape Canaveral SLC-40\, Florida.\nFree: NASA+
-  and NASA YouTube\; SpaceX webcast on X\nhttps://plus.nasa.gov/\nWindow: S
- ep 2026 (NET Sep 12)\nISS Dragon crew rotations recur ~every 6 months
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:SPACE
-URL:https://plus.nasa.gov/
-END:VEVENT
-BEGIN:VEVENT
-UID:taylor-pili-croke-park-undisputed@pinnacle
-DTSTAMP:20260901T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:🟡 RADAR: Katie Taylor vs Flora Pili — Undisputed Super Lightwe
- ight\, Croke Park Farewell
-DESCRIPTION:🔴 Confirmed for Sat Sep 5\, 2026: Taylor's farewell in front
-  of 80\,000 at Croke Park\, Dublin — WBA/WBO/IBF/Ring belts + vacant WBC
-  for undisputed at 140. First pro boxing at Croke Park since Ali in 1972. 
- Upgrade to locked when DAZN confirms broadcast/ringwalk times (expected ~2
- 2:00 local).\nFree: Possible free-to-air in Ireland (RTE/Virgin Media righ
- ts talks ongoing\, unconfirmed)\nPremium: DAZN (live worldwide)\nhttps://w
- ww.matchroomboxing.com/news/katie-taylor-lands-historic-croke-park-undispu
- ted-world-title-farewell-in-ireland-against-flora-pili-on-saturday-septemb
- er-5-live-worldwide-on-dazn/\nWindow: September 2026
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:STRENGTH
-URL:https://www.matchroomboxing.com/news/katie-taylor-lands-historic-croke-
- park-undisputed-world-title-farewell-in-ireland-against-flora-pili-on-satu
- rday-september-5-live-worldwide-on-dazn/
-END:VEVENT
-BEGIN:VEVENT
-UID:dream-chaser-demo-1@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: Sierra Space Dream Chaser 'Tenacity' — First Orbital 
- Flight
-DESCRIPTION:🟢 First orbital flight of a commercial winged spaceplane —
-  first runway-landing orbital vehicle since the Shuttle. ULA Vulcan Centau
- r from Cape Canaveral\; free-flyer demo mission.\nFree: ULA webcast (ulala
- unch.com) and YouTube\nhttps://www.ulalaunch.com/\nWindow: Oct-Dec 2026 (N
- ET Q4 2026\, long slip history)
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:SPACE
-URL:https://www.ulalaunch.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:f1-2026-title-clinch-watch@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: F1 2026 Title-Clinch Race (TBD)
-DESCRIPTION:🔴 Any race where the drivers' title can be clinched is pinna
- cle. Unknowable at round 10 of 24\; earliest plausible clinch is ~Austin (
- Oct 23-25) / Mexico City (Oct 30-Nov 1). Refresh runs will lock the specif
- ic clinch-possible races as standings develop.\nFree: Race highlights free
-  on YouTube post-race\nPremium: F1 TV Pro/Premium\; Sky Sports F1 (UK)\; E
- SPN (US)\nhttps://www.formula1.com/en/racing/2026\nWindow: Oct 2026
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:MOTOR
-URL:https://www.formula1.com/en/racing/2026
-END:VEVENT
-BEGIN:VEVENT
-UID:hyrox-elite-series-2026-hamburg@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: HYROX Elite Series Race 1 — Hamburg (Elite 15 Singles
- )
-DESCRIPTION:🟢 Season opener of the invite-only Elite Series (the format 
- replacing Majors): the world's top 15 men and women race head-to-head at H
- amburg Messe\, Fri Oct 30\; podium spots earn Worlds qualification. Sessio
- n times TBA.\nFree: HYROX official YouTube live stream — free worldwide\
- nhttps://hyrox.com/elite-series-races/\nWindow: Oct 2026\n5 Elite Series r
- aces per season\; races 3-5 unannounced (expect Jan-May 2027)
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://hyrox.com/elite-series-races/
-END:VEVENT
-BEGIN:VEVENT
-UID:ifsc-salt-lake-city-2026@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: World Climbing Series (IFSC World Cup) Salt Lake City 
- — Boulder Finals
-DESCRIPTION:🟢 Boulder finals of the only 2026 US World Cup\, Salt Lake C
- ity (event Oct 16-18\; finals evenings\, times TBA).\nFree: YouTube live s
- tream (free in US/Canada and most regions)\nPremium: Eurosport / HBO Max (
- Europe)\nhttps://www.worldclimbing.com/calendar/index\nWindow: October 202
- 6\nAnnual World Cup stop
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.worldclimbing.com/calendar/index
-END:VEVENT
-BEGIN:VEVENT
-UID:ifsc-santiago-2026@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: World Climbing Series (IFSC World Cup) Santiago — Lea
- d Finals (Season Finale)
-DESCRIPTION:🟢 Season-closing lead (+speed) finals in Santiago\, Chile\, 
- Oct 23-25 — first World Cup ever held in South America\; session times T
- BA.\nFree: YouTube live stream (most regions)\nPremium: Eurosport / HBO Ma
- x (Europe)\nhttps://www.worldclimbing.com/calendar/index\nWindow: October 
- 2026\nAnnual World Cup season finale
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.worldclimbing.com/calendar/index
-END:VEVENT
-BEGIN:VEVENT
-UID:neutron-first-flight@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: Rocket Lab Neutron — First Flight
-DESCRIPTION:🟢 Debut of Rocket Lab's reusable medium-lift Neutron — fir
- st new US medium-class reusable rocket to challenge Falcon 9. Launch Compl
- ex 3\, Wallops Island\, Virginia.\nFree: Rocket Lab webcast (rocketlabusa.
- com) and YouTube\nhttps://www.rocketlabusa.com/live-stream/\nWindow: Oct-D
- ec 2026 (NET Q4 2026\, slips likely after Jan tank-test failure)
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:SPACE
-URL:https://www.rocketlabusa.com/live-stream/
-END:VEVENT
-BEGIN:VEVENT
-UID:rampage-2026@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: Red Bull Rampage 2026
-DESCRIPTION:🟢 Freeride MTB's ultimate proving ground near Virgin\, Utah 
- — 25th anniversary edition\, with a permit filed to return to the origin
- al 2001 Kolob Terrace venue.\nFree: Red Bull TV live stream\nhttps://www.r
- edbull.com/us-en/event-series/red-bull-rampage\nWindow: October 2026 (expe
- cted\; dates TBA)\nAnnual
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.redbull.com/us-en/event-series/red-bull-rampage
-END:VEVENT
-BEGIN:VEVENT
-UID:shenzhou-24@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: Shenzhou-24 Crew Launch to Tiangong
-DESCRIPTION:🟢 Crewed Tiangong rotation carrying the first Pakistani astr
- onaut (short-duration visit). Jiuquan Satellite Launch Center\, China.\nFr
- ee: CGTN live stream (YouTube/cgtn.com)\nhttps://www.cgtn.com/\nWindow: Oc
- t 2026 (NET\, per CMSA planning)\nShenzhou crew rotations recur ~every 6 m
- onths
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:SPACE
-URL:https://www.cgtn.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:world-series-2026@pinnacle
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🟡 RADAR: World Series 2026
-DESCRIPTION:🟢 MLB's championship series — Game 1 Fri Oct 23\, potentia
- l Game 7 on Halloween Oct 31\, 2026\; ballparks TBD by pennant winners. Cl
- inching games + any Game 7 get locked by refresh runs.\nFree: FOX (US OTA)
- \nPremium: Fubo / MLB.tv market restrictions apply\nhttps://www.mlb.com/po
- stseason\nWindow: Oct 2026\nAnnual
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:TEAM
-URL:https://www.mlb.com/postseason
-END:VEVENT
-BEGIN:VEVENT
-UID:blue-ghost-mission-2@pinnacle
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:🟡 RADAR: Firefly Blue Ghost Mission 2 — First Commercial Far-S
- ide Moon Landing
-DESCRIPTION:🟢 First American/commercial landing attempt on the Moon's fa
- r side ('Riders 2 the Dark') with Elytra relay orbiter\, ESA Lunar Pathfin
- der and UAE Rashid 2 rover. Falcon 9 from Cape Canaveral.\nFree: NASA+ / S
- paceX launch webcast\; Firefly mission updates\nhttps://fireflyspace.com/m
- issions/blue-ghost-mission-2/\nWindow: Nov-Dec 2026 (NET late 2026)
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:SPACE
-URL:https://fireflyspace.com/missions/blue-ghost-mission-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:lol-worlds-2026-final@pinnacle
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:🟡 RADAR: LoL Worlds 2026 — Grand Final
-DESCRIPTION:🟢 Bo5 for the Summoner's Cup\, Nov 14 at Barclays Center\, B
- rooklyn — first Worlds final on the US East Coast\; time TBA.\nFree: lol
- esports.com\, Twitch\, YouTube — free worldwide\nhttps://lolesports.com\
- nWindow: Nov 2026\nAnnual
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:MIND
-URL:https://lolesports.com
-END:VEVENT
-BEGIN:VEVENT
-UID:nazare-big-wave-2026-27@pinnacle
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:🟡 RADAR: TUDOR Nazaré Big Wave Challenge 2026-27
-DESCRIPTION:🟢 The world's biggest ridden waves at Praia do Norte\, Nazar
- é\, Portugal — contest window Nov 1\, 2026 to Mar 31\, 2027\, greenlit 
- only when a monster swell lines up.\nFree: worldsurfleague.com + YouTube l
- ive stream\nhttps://www.worldsurfleague.com/watch\nWindow: November 2026 (
- season window opens\; swell-dependent)\nAnnual season window
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.worldsurfleague.com/watch
-END:VEVENT
-BEGIN:VEVENT
-UID:redbull-cliff-diving-muscat-2026@pinnacle
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:🟡 RADAR: Red Bull Cliff Diving World Series 2026 — Season Fina
- le\, Muscat
-DESCRIPTION:🟢 World Series title decided Nov 12-14 across Wadi Hawer's c
- anyon and final dives off Mutrah harbour\, Muscat\, Oman — first women's
-  competition in Oman\; schedule TBA.\nFree: Red Bull TV live stream\nhttps
- ://www.redbull.com/int-en/event-series/red-bull-cliff-diving\nWindow: Nove
- mber 2026\nAnnual series finale
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.redbull.com/int-en/event-series/red-bull-cliff-diving
-END:VEVENT
-BEGIN:VEVENT
-UID:wcc-2026-gukesh-sindarov@pinnacle
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:🟡 RADAR: FIDE World Chess Championship 2026: Gukesh vs Sindarov
-DESCRIPTION:🟢 Chess's ultimate title match — every game is the final. 
- Gukesh (IND) defends vs Candidates winner Sindarov (UZB) in Geneva\, Nov 2
- 5-Dec 15 — youngest WC match in history\, both players 20. Game times TB
- A\; lock per-game entries when FIDE publishes the schedule.\nFree: FIDE Yo
- uTube/Twitch official broadcast + Chess.com and ChessBase India coverage 
- — free\nhttps://www.fide.com/geneva-to-host-fide-world-championship-matc
- h-2026/\nWindow: Nov 2026\nBiennial (every 2 years)
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:MIND
-URL:https://www.fide.com/geneva-to-host-fide-world-championship-match-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:cs2-pgl-major-singapore-2026-grand-final@pinnacle
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:🟡 RADAR: PGL Major Singapore 2026 (CS2) — Grand Final
-DESCRIPTION:🟢 Counter-Strike's Valve Major decider\, Dec 13 at Singapore
-  Indoor Stadium — first Major in Southeast Asia\; time TBA.\nFree: Twitc
- h (twitch.tv/pgl) and PGL YouTube — free worldwide\nhttps://liquipedia.n
- et/counterstrike/PGL/2026/Singapore\nWindow: Dec 2026\nTwo Valve Majors pe
- r year
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:MIND
-URL:https://liquipedia.net/counterstrike/PGL/2026/Singapore
-END:VEVENT
-BEGIN:VEVENT
-UID:eddie-aikau-2026-27@pinnacle
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:🟡 RADAR: The Eddie Aikau Big Wave Invitational 2026-27
-DESCRIPTION:🟢 Big-wave surfing's most hallowed one-day event at Waimea B
- ay\, Oahu — runs only on 40 ft+ faces\; the 2025-26 window closed Mar 6 
- without running.\nFree: YouTube live stream (Rip Curl / event channels) + 
- theeddieaikau.com\nhttps://www.theeddieaikau.com/\nWindow: December 2026 (
- holding period opens\, conditions-dependent)\nAnnual holding period (rarel
- y runs)
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.theeddieaikau.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:fide-world-rapid-blitz-2026@pinnacle
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:🟡 RADAR: FIDE World Rapid & Blitz Championships 2026
-DESCRIPTION:🟢 The year-end speed-chess world titles — the field (Magnu
- s included\, most years) plays for two crowns in six days. Host/dates unan
- nounced\; traditionally Dec 26-31. Lock the Rapid and Blitz final days sep
- arately once FIDE announces.\nFree: FIDE YouTube official broadcast — fr
- ee\nhttps://www.fide.com/fide-world-championship-cycle-2025-2026/\nWindow:
-  Dec 2026\nAnnual
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:MIND
-URL:https://www.fide.com/fide-world-championship-cycle-2025-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:pipe-masters-2026@pinnacle
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:🟡 RADAR: WSL Pipe Masters 2026 — World Title Decider
-DESCRIPTION:🟢 WSL scrapped the one-day Finals for 2026 — both world ti
- tles are now decided at a reimagined\, 1.5x-points Pipe Masters at Banzai 
- Pipeline\, Oahu.\nFree: worldsurfleague.com / WSL app / YouTube (region-de
- pendent)\nPremium: ESPN+ (US\, later rounds)\nhttps://www.worldsurfleague.
- com/\nWindow: December 2026 (holding window Dec 8-20\, swell-dependent)\nA
- nnual season finale
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.worldsurfleague.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:aus-open-2027-mens-final@pinnacle
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -447,20 +54,72 @@ CATEGORIES:SPACE
 URL:https://www.axiomspace.com/missions
 END:VEVENT
 BEGIN:VEVENT
-UID:gaganyaan-h1@pinnacle
+UID:blue-ghost-mission-2@pinnacle
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:🟡 RADAR: ISRO Gaganyaan H1 — India's First Crewed Spaceflight
-DESCRIPTION:🟢 India becomes the fourth nation to launch humans to orbit 
- on its own vehicle — HLVM3 from Satish Dhawan Space Centre\, Sriharikota
- .\nFree: ISRO official webcast (isro.gov.in) and ISRO YouTube\nhttps://www
- .isro.gov.in/\nWindow: Jan-Mar 2027 (NET Q1 2027\, slips likely\; uncrewed
-  G-tests must fly first)
+SUMMARY:🟡 RADAR: Firefly Blue Ghost Mission 2 — First Commercial Far-S
+ ide Moon Landing
+DESCRIPTION:🟢 First American/commercial landing attempt on the Moon's fa
+ r side ('Riders 2 the Dark') with Elytra relay orbiter\, ESA Lunar Pathfin
+ der and UAE Rashid 2 rover. Falcon 9 from Cape Canaveral.\nFree: NASA+ / S
+ paceX launch webcast\; Firefly mission updates\nhttps://fireflyspace.com/m
+ issions/blue-ghost-mission-2/\nWindow: Jan-Dec 2027 (2027\, no date announ
+ ced)
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CATEGORIES:SPACE
-URL:https://www.isro.gov.in/
+URL:https://fireflyspace.com/missions/blue-ghost-mission-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-moon-mk1-pathfinder@pinnacle
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟡 RADAR: Blue Origin Blue Moon MK1 'Endurance' — First Lunar L
+ anding Attempt
+DESCRIPTION:🟢 Blue Origin's first Moon landing attempt — largest lande
+ r since Apollo\, BE-7 cryogenic propulsion\, precision landing near lunar 
+ South Pole with NASA SCALPSS. New Glenn from Cape Canaveral LC-36.\nFree: 
+ Blue Origin webcast (blueorigin.com) and YouTube\nhttps://www.blueorigin.c
+ om/blue-moon\nWindow: Jan-Mar 2027 (NET Q1 2027\, no date announced)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://www.blueorigin.com/blue-moon
+END:VEVENT
+BEGIN:VEVENT
+UID:eddie-aikau-2026-27@pinnacle
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟡 RADAR: The Eddie Aikau Big Wave Invitational 2026-27
+DESCRIPTION:🟢 Big-wave surfing's most hallowed one-day event at Waimea B
+ ay\, Oahu — runs only on 40 ft+ faces\; the 2025-26 window closed Mar 6 
+ without running.\nFree: YouTube live stream (Rip Curl / event channels) + 
+ theeddieaikau.com\nhttps://www.theeddieaikau.com/\nWindow: Jan-Mar 2027 (h
+ olding period open now\, closes Mar 4\, conditions-dependent)\nAnnual hold
+ ing period (rarely runs)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ADVENTURE
+URL:https://www.theeddieaikau.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:griffin-mission-1@pinnacle
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟡 RADAR: Astrobotic Griffin-1 — Lunar South Pole Landing
+DESCRIPTION:🟢 Astrobotic's second Moon landing attempt\, after Peregrine
+  was lost in 2024. A large cargo lander bound for the Nobile crater region
+  on a Falcon Heavy from Kennedy.\nFree: NASA+ / SpaceX launch webcast\nhtt
+ ps://www.astrobotic.com/griffin-1-mission-update/\nWindow: Jan 2027 (NET\,
+  no date announced)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://www.astrobotic.com/griffin-1-mission-update/
 END:VEVENT
 BEGIN:VEVENT
 UID:haven-1-launch@pinnacle
@@ -479,6 +138,55 @@ CATEGORIES:SPACE
 URL:https://www.vastspace.com/haven-1
 END:VEVENT
 BEGIN:VEVENT
+UID:im-3-lunar-landing@pinnacle
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟡 RADAR: Intuitive Machines IM-3 — Moon Landing at Reiner Gamm
+ a
+DESCRIPTION:🟢 A Nova-C lander heads for a lunar swirl to study its unexp
+ lained magnetic field. Intuitive Machines' first two landers both tipped o
+ ver.\nFree: NASA+ / SpaceX launch webcast\nhttps://science.nasa.gov/lunar-
+ science/clps-deliveries/\nWindow: Jan-Mar 2027 (NET Q1 2027)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://science.nasa.gov/lunar-science/clps-deliveries/
+END:VEVENT
+BEGIN:VEVENT
+UID:nazare-big-wave-2026-27@pinnacle
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟡 RADAR: TUDOR Nazaré Big Wave Challenge 2026-27
+DESCRIPTION:🟢 The world's biggest ridden waves at Praia do Norte\, Nazar
+ é\, Portugal — contest window Nov 1\, 2026 to Mar 31\, 2027\, greenlit 
+ only when a monster swell lines up.\nFree: worldsurfleague.com + YouTube l
+ ive stream\nhttps://www.worldsurfleague.com/watch\nWindow: Jan-Mar 2027 (s
+ eason window open now\, closes Mar 31\, swell-dependent)\nAnnual season wi
+ ndow
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ADVENTURE
+URL:https://www.worldsurfleague.com/watch
+END:VEVENT
+BEGIN:VEVENT
+UID:neutron-first-flight@pinnacle
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟡 RADAR: Rocket Lab Neutron — First Flight
+DESCRIPTION:🟢 Debut of Rocket Lab's reusable medium-lift Neutron — fir
+ st new US medium-class reusable rocket to challenge Falcon 9. Launch Compl
+ ex 3\, Wallops Island\, Virginia.\nFree: Rocket Lab webcast (rocketlabusa.
+ com) and YouTube\nhttps://www.rocketlabusa.com/live-stream/\nWindow: Jan-D
+ ec 2027 (2027\, no date announced)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://www.rocketlabusa.com/live-stream/
+END:VEVENT
+BEGIN:VEVENT
 UID:nfl-conference-championships-2027@pinnacle
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -492,6 +200,22 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CATEGORIES:TEAM
 URL:https://www.nfl.com/schedules/
+END:VEVENT
+BEGIN:VEVENT
+UID:starship-flight-17@pinnacle
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟡 RADAR: SpaceX Starship Flight 17 — First Florida Launch (pla
+ nned)
+DESCRIPTION:🟢 Planned as the first Starship launch from Florida\, at Ken
+ nedy Space Center LC-39A. No date announced.\nFree: SpaceX webcast on X\; 
+ live coverage on NASASpaceflight\nhttps://www.spacex.com/vehicles/starship
+ /\nWindow: Jan 2027 (tentative\, no date announced)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://www.spacex.com/vehicles/starship/
 END:VEVENT
 BEGIN:VEVENT
 UID:tata-steel-masters-2027-final-round@pinnacle
@@ -526,6 +250,22 @@ CATEGORIES:MIND
 URL:https://www.freestyle-chess.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:hyrox-elite-series-2027-bangkok@pinnacle
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🟡 RADAR: HYROX Elite Series Race 3 — Bangkok (Elite 15 Singles
+ )
+DESCRIPTION:🟢 Race 3 of the five-race Elite Series\, Feb 11-12\, 2027. T
+ he Elite 15 Singles day and start times are not published yet.\nFree: HYRO
+ X official YouTube live stream — free worldwide\nhttps://hyrox.com/elite
+ -series-races/\nWindow: Feb 2027\n5 Elite Series races per season
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ENDURANCE
+URL:https://hyrox.com/elite-series-races/
+END:VEVENT
+BEGIN:VEVENT
 UID:super-bowl-lxi@pinnacle
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -543,6 +283,22 @@ URL:https://www.espn.com/nfl/story/_/id/47819308/super-bowl-2027-espn-how-w
  atch-schedule-facts-stats
 END:VEVENT
 BEGIN:VEVENT
+UID:hyrox-elite-series-2027-las-vegas@pinnacle
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:🟡 RADAR: HYROX Elite Series Race 4 — Las Vegas (Elite 15 Singl
+ es)
+DESCRIPTION:🟢 Race 4 of the five-race Elite Series\, Mar 12-13\, 2027. T
+ he Elite 15 Singles day and start times are not published yet.\nFree: HYRO
+ X official YouTube live stream — free worldwide\nhttps://hyrox.com/elite
+ -series-races/\nWindow: Mar 2027\n5 Elite Series races per season
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ENDURANCE
+URL:https://hyrox.com/elite-series-races/
+END:VEVENT
+BEGIN:VEVENT
 UID:boston-marathon-2027@pinnacle
 DTSTAMP:20270401T000000Z
 DTSTART;VALUE=DATE:20270401
@@ -557,6 +313,23 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CATEGORIES:ENDURANCE
 URL:https://www.baa.org/races/boston-marathon
+END:VEVENT
+BEGIN:VEVENT
+UID:dream-chaser-demo-1@pinnacle
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:🟡 RADAR: Sierra Space Dream Chaser 'Tenacity' — First Orbital 
+ Flight
+DESCRIPTION:🟢 First orbital flight of a commercial winged spaceplane —
+  first runway-landing orbital vehicle since the Shuttle. ULA Vulcan Centau
+ r from Cape Canaveral\; free-flyer demo mission.\nFree: ULA webcast (ulala
+ unch.com) and YouTube\nhttps://www.ulalaunch.com/\nWindow: Apr-Dec 2027 (N
+ ET Q2 2027\, reports differ)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://www.ulalaunch.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:london-marathon-2027@pinnacle
@@ -589,6 +362,21 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CATEGORIES:TEAM
 URL:https://www.uefa.com/uefachampionsleague/
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-elite-series-2027-lyon@pinnacle
+DTSTAMP:20270501T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🟡 RADAR: HYROX Elite Series Race 5 — Lyon (Elite 15 Singles)
+DESCRIPTION:🟢 Race 5 of the five-race Elite Series\, May 13-14\, 2027. T
+ he Elite 15 Singles day and start times are not published yet.\nFree: HYRO
+ X official YouTube live stream — free worldwide\nhttps://hyrox.com/elite
+ -series-races/\nWindow: May 2027\n5 Elite Series races per season
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ENDURANCE
+URL:https://hyrox.com/elite-series-races/
 END:VEVENT
 BEGIN:VEVENT
 UID:isle-of-man-tt-2027@pinnacle
@@ -759,6 +547,22 @@ CATEGORIES:ADVENTURE
 URL:https://www.redbullxalps.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:change-7-lunar-landing@pinnacle
+DTSTAMP:20270801T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:🟡 RADAR: Chang'e 7 — China's Lunar South Pole Landing
+DESCRIPTION:🟢 An orbiter\, lander\, rover and hopping probe going to Sha
+ ckleton crater to look for water ice. China called off the August 2026 lau
+ nch.\nFree: CGTN live stream (YouTube/cgtn.com)\nhttps://en.wikipedia.org/
+ wiki/Chang%27e_7\nWindow: Aug 2027 (placeholder: 2027\, no month announced
+ )
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://en.wikipedia.org/wiki/Chang%27e_7
+END:VEVENT
+BEGIN:VEVENT
 UID:sydney-marathon-2027@pinnacle
 DTSTAMP:20270801T000000Z
 DTSTART;VALUE=DATE:20270801
@@ -822,6 +626,22 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CATEGORIES:TEAM
 URL:https://www.rugbyworldcup.com/2027/en/matches
+END:VEVENT
+BEGIN:VEVENT
+UID:gaganyaan-h1@pinnacle
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:🟡 RADAR: ISRO Gaganyaan H1 — India's First Crewed Spaceflight
+DESCRIPTION:🟢 India becomes the fourth nation to launch humans to orbit 
+ on its own vehicle — HLVM3 from Satish Dhawan Space Centre\, Sriharikota
+ .\nFree: ISRO official webcast (isro.gov.in) and ISRO YouTube\nhttps://www
+ .isro.gov.in/\nWindow: Dec 2027 (placeholder: no current official date\, 2
+ 028 possible)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://www.isro.gov.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:la28-olympics-medal-finals@pinnacle

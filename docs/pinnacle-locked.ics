@@ -7,271 +7,70 @@ X-WR-CALNAME:Pinnacle — Locked
 X-WR-TIMEZONE:UTC
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ti-2026-grand-final@pinnacle
-DTSTAMP:20260823T170000Z
-DTSTART:20260823T170000Z
-DTEND:20260823T220000Z
-SUMMARY:The International 2026 — Grand Final
-DESCRIPTION:🟢 Dota 2's world championship Bo5 decider\, Aug 23 at Orient
- al Sports Center\, Shanghai (main event Aug 20-23)\; broadcast start 10 AM
-  PT / 1 PM ET.\nResult: Team Spirit def. TEAM VISION 3-2 (Bo5)\, record 3r
- d TI title\nFree: Twitch (twitch.tv/dota2ti) and YouTube — free worldwid
- e\nhttps://liquipedia.net/dota2/The_International/2026\nAnnual
+UID:pipe-masters-2026@pinnacle
+DTSTAMP:20261219T174500Z
+DTSTART:20261219T174500Z
+DTEND:20261220T011000Z
+SUMMARY:WSL Pipe Masters 2026 — Finals Day
+DESCRIPTION:🟢 Finals day at Banzai Pipeline\, Oahu\, with both world tit
+ les decided. The WSL dropped its one-day Finals for 2026.\nResult: Event: 
+ Leonardo Fioravanti and Molly Picklum. World titles: Gabriel Medina\, his 
+ fourth\, and Picklum\, her second straight\nFree: worldsurfleague.com / WS
+ L app / YouTube (region-dependent)\nPremium: ESPN+ (US\, later rounds)\nht
+ tps://www.worldsurfleague.com/\nAnnual season finale
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ADVENTURE
+URL:https://www.worldsurfleague.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:starship-flight-16@pinnacle
+DTSTAMP:20261221T211456Z
+DTSTART:20261221T211456Z
+DTEND:20261222T194600Z
+SUMMARY:SpaceX Starship Flight 16 — First Full Recovery of an Orbital Roc
+ ket
+DESCRIPTION:🟢 Both halves of the rocket caught by the launch tower at St
+ arbase\, Texas: the booster minutes after launch\, the ship the next day a
+ fter 22 hours in orbit.\nResult: Booster and ship both caught\, the first 
+ time an entire orbital rocket has been recovered\nFree: SpaceX webcast on 
+ X\; live coverage on NASASpaceflight and VideoFromSpace\nhttps://www.space
+ x.com/vehicles/starship/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:SPACE
+URL:https://www.spacex.com/vehicles/starship/
+END:VEVENT
+BEGIN:VEVENT
+UID:fide-world-rapid-2026-final-day@pinnacle
+DTSTAMP:20261228T110000Z
+DTSTART:20261228T110000Z
+DTEND:20261228T173000Z
+SUMMARY:FIDE World Rapid Championship 2026 — Final Day (Istanbul)
+DESCRIPTION:🟢 The last four Open rounds and last three Women's rounds de
+ cide both world rapid titles\, with a play-off at 19:30 local if needed. M
+ agnus Carlsen defends the Open title.\nFree: FIDE YouTube official broadca
+ st + Chess.com coverage — free\nhttps://worldrapidandblitz.fide.com/\nAn
+ nual
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:MIND
-URL:https://liquipedia.net/dota2/The_International/2026
+URL:https://worldrapidandblitz.fide.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:utmb-2026@pinnacle
-DTSTAMP:20260828T154500Z
-DTSTART:20260828T154500Z
-DTEND:20260829T124500Z
-SUMMARY:UTMB Mont-Blanc 2026
-DESCRIPTION:🟢 The 174 km / 9\,900 m+ Ultra-Trail du Mont-Blanc from Cham
- onix — trail running's undisputed pinnacle\; entry covers the start thro
- ugh the winner's finish.\nFree: live.utmb.world + YouTube live stream\nhtt
- ps://montblanc.utmb.world/races/UTMB\nAnnual
+UID:fide-world-blitz-2026-final-day@pinnacle
+DTSTAMP:20261230T110000Z
+DTSTART:20261230T110000Z
+DTEND:20261230T180000Z
+SUMMARY:FIDE World Blitz Championship 2026 — Final Day (Istanbul)
+DESCRIPTION:🟢 The last Swiss rounds\, then the knockout. Open semi-final
+ s start at 17:30 local and the final at 19:15 (16:15Z). Magnus Carlsen def
+ ends the Open title.\nFree: FIDE YouTube official broadcast + Chess.com co
+ verage — free\nhttps://worldrapidandblitz.fide.com/\nAnnual
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://montblanc.utmb.world/races/UTMB
-END:VEVENT
-BEGIN:VEVENT
-UID:mvpw06-mayer-cameron-unification@pinnacle
-DTSTAMP:20260829T180000Z
-DTSTART:20260829T180000Z
-DTEND:20260829T220000Z
-SUMMARY:Mikaela Mayer vs Chantelle Cameron — Super Welterweight Unificati
- on
-DESCRIPTION:🔴 WBA/WBC champ Mayer vs WBO champ Cameron — three-belt 15
- 4-lb unification headlining the all-female MVPW-06 UK-vs-USA card at bp pu
- lse LIVE\, Birmingham. Card starts 7 PM BST\; main-event ring walks from ~
- 9:30 PM BST.\nPremium: Sky Sports (UK)\; ESPN+ (US)\nhttps://www.mostvalua
- blepromotions.com/mikaela-mayer-vs-chantelle-cameron-set-for-mvpw-06-uk-vs
- -usa/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:STRENGTH
-URL:https://www.mostvaluablepromotions.com/mikaela-mayer-vs-chantelle-camer
- on-set-for-mvpw-06-uk-vs-usa/
-END:VEVENT
-BEGIN:VEVENT
-UID:diamond-league-final-2026-day1@pinnacle
-DTSTAMP:20260904T180000Z
-DTSTART:20260904T180000Z
-DTEND:20260904T200500Z
-SUMMARY:Wanda Diamond League Final 2026 — Day 1 (Memorial Van Damme\, Bru
- ssels)
-DESCRIPTION:🔴 Season-ending final of top-tier track & field: 16 Diamond 
- Trophies decided on night one\, incl. men's & women's 100m and Duplantis i
- n the pole vault at King Baudouin Stadium.\nFree: Wanda Diamond League You
- Tube in select territories\; FloTrack 'Athlete's Lounge' free simulcasts f
- or some 2026 meets\nPremium: FloTrack / FloSports app (US & Canada)\nhttps
- ://brussels.diamondleague.com/en/\nAnnual (final host rotates)
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://brussels.diamondleague.com/en/
-END:VEVENT
-BEGIN:VEVENT
-UID:diamond-league-final-2026-day2@pinnacle
-DTSTAMP:20260905T180000Z
-DTSTART:20260905T180000Z
-DTEND:20260905T200500Z
-SUMMARY:Wanda Diamond League Final 2026 — Day 2 (Memorial Van Damme\, Bru
- ssels)
-DESCRIPTION:🔴 Closing night of the Diamond League Final: the remaining 1
- 6 Diamond Trophies incl. men's & women's 200m — all 32 season champions 
- crowned by night's end.\nFree: Wanda Diamond League YouTube in select terr
- itories\; FloTrack 'Athlete's Lounge' free simulcasts for some 2026 meets\
- nPremium: FloTrack / FloSports app (US & Canada)\nhttps://brussels.diamond
- league.com/en/\nAnnual (final host rotates)
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://brussels.diamondleague.com/en/
-END:VEVENT
-BEGIN:VEVENT
-UID:ifsc-koper-2026@pinnacle
-DTSTAMP:20260905T180000Z
-DTSTART:20260905T180000Z
-DTEND:20260905T200000Z
-SUMMARY:World Climbing Series (IFSC World Cup) Koper — Lead Finals
-DESCRIPTION:🟢 Lead finals under the lights in Koper\, Slovenia — the p
- innacle session of the stop\, awards immediately after.\nFree: YouTube liv
- e stream (most regions\; geo-blocked in Europe)\nPremium: Eurosport / HBO 
- Max (Europe)\nhttps://www.worldclimbing.com/events/world-climbing-series-k
- oper-2026\nAnnual World Cup stop
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.worldclimbing.com/events/world-climbing-series-koper-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:us-open-2026-womens-final@pinnacle
-DTSTAMP:20260912T200000Z
-DTSTART:20260912T200000Z
-DTEND:20260912T233000Z
-SUMMARY:US Open 2026 Women's Singles Final
-DESCRIPTION:🟢 Grand Slam final under the New York lights. Arthur Ashe St
- adium\, USTA Billie Jean King NTC\, Flushing\, NY.\nFree: ABC windows per 
- published broadcast plan (US OTA)\; 9Now (Australia)\nPremium: ESPN / ESPN
- + (US)\, Sky Sports (UK)\nhttps://www.usopen.org/en_US/about/eventschedule
- .html\nAnnual
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:TEAM
-URL:https://www.usopen.org/en_US/about/eventschedule.html
-END:VEVENT
-BEGIN:VEVENT
-UID:us-open-2026-mens-final@pinnacle
-DTSTAMP:20260913T180000Z
-DTSTART:20260913T180000Z
-DTEND:20260913T213000Z
-SUMMARY:US Open 2026 Men's Singles Final
-DESCRIPTION:🟢 The last Grand Slam final of the season. Arthur Ashe Stadi
- um\, USTA Billie Jean King NTC\, Flushing\, NY.\nFree: ABC windows per pub
- lished broadcast plan (US OTA)\; 9Now (Australia)\nPremium: ESPN / ESPN+ (
- US)\, Sky Sports (UK)\nhttps://www.usopen.org/en_US/about/eventschedule.ht
- ml\nAnnual
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:TEAM
-URL:https://www.usopen.org/en_US/about/eventschedule.html
-END:VEVENT
-BEGIN:VEVENT
-UID:uci-road-worlds-2026-women-rr@pinnacle
-DTSTAMP:20260926T130000Z
-DTSTART:20260926T130000Z
-DTEND:20260926T181000Z
-SUMMARY:UCI Road World Championships 2026 — Elite Women's Road Race (Mont
- réal)
-DESCRIPTION:🔴 The rainbow jersey — women's world title over 180.4km / 
- 2\,570m: Brossard start\, 8 laps of the Mount Royal circuit with the Camil
- lien-Houde climb.\nFree: UCI YouTube (@ucichannel) in select non-rights te
- rritories\nPremium: FloBikes (US & Canada)\nhttps://www.montreal2026.org/e
- n/\nAnnual (host rotates)
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://www.montreal2026.org/en/
-END:VEVENT
-BEGIN:VEVENT
-UID:berlin-marathon-2026@pinnacle
-DTSTAMP:20260927T071500Z
-DTSTART:20260927T071500Z
-DTEND:20260927T094500Z
-SUMMARY:BMW Berlin Marathon 2026
-DESCRIPTION:🟢 The fastest marathon course on earth — venue of nearly e
- very men's world record of the modern era\; the annual WR-attempt race thr
- ough the Brandenburg Gate.\nFree: Free worldwide live stream on YouTube/Fa
- cebook (per race guide)\; ARD/rbb (Germany)\nPremium: FloTrack (US)\nhttps
- ://www.bmw-berlin-marathon.com/en/\nAnnual
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://www.bmw-berlin-marathon.com/en/
-END:VEVENT
-BEGIN:VEVENT
-UID:uci-road-worlds-2026-men-rr@pinnacle
-DTSTAMP:20260927T130000Z
-DTSTART:20260927T130000Z
-DTEND:20260927T194000Z
-SUMMARY:UCI Road World Championships 2026 — Elite Men's Road Race (Montr
- éal)
-DESCRIPTION:🔴 Cycling's biggest one-day prize — the men's rainbow jers
- ey over 273.7km / 3\,803m: 12 laps of Mount Royal with 11%+ ramps\, first 
- Worlds in Canada since 1974.\nFree: UCI YouTube (@ucichannel) in select no
- n-rights territories\nPremium: FloBikes (US & Canada)\nhttps://www.montrea
- l2026.org/en/\nAnnual (host rotates)
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://www.montreal2026.org/en/
-END:VEVENT
-BEGIN:VEVENT
-UID:ironman-worlds-kona-2026@pinnacle
-DTSTAMP:20261010T162500Z
-DTSTART:20261010T162500Z
-DTEND:20261011T003000Z
-SUMMARY:IRONMAN World Championship 2026 — Kona
-DESCRIPTION:🟢 Kailua-Kona\, Hawaii — pro men and women race the sport'
- s most iconic course on the same day for the first time since 2019. Entry 
- runs from the pro cannon to the winners' finish.\nFree: YouTube live strea
- m (IRONMAN Triathlon channel) + Ironman Pro Series\nhttps://www.ironman.co
- m/races/im-world-championship\nAnnual
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ADVENTURE
-URL:https://www.ironman.com/races/im-world-championship
-END:VEVENT
-BEGIN:VEVENT
-UID:chicago-marathon-2026@pinnacle
-DTSTAMP:20261011T123000Z
-DTSTART:20261011T123000Z
-DTEND:20261011T150000Z
-SUMMARY:Bank of America Chicago Marathon 2026
-DESCRIPTION:🟢 48th running of the flat\, fast Major where the men's worl
- d record fell in 2023 — pro men and women off at 7:30 AM through Grant P
- ark. Added 2026-08-31: all seven Marathon Majors now tracked.\nFree: NBC 5
-  Chicago / Telemundo Chicago + free stream at nbcchicago.com (7 AM-3 PM CT
- )\nPremium: Peacock simulstream (2025 pattern\, unconfirmed for 2026)\; Fl
- oSports/Eurosport intl\nhttps://www.chicagomarathon.com/\nAnnual
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://www.chicagomarathon.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:nyc-marathon-2026@pinnacle
-DTSTAMP:20261101T133500Z
-DTSTART:20261101T133500Z
-DTEND:20261101T163000Z
-SUMMARY:TCS New York City Marathon 2026
-DESCRIPTION:🟢 50th running of the five-borough race — the biggest mara
- thon on earth. Pro women 8:35 AM\, pro men 9:05 AM EST\, Verrazzano to Cen
- tral Park. Added 2026-08-31 per the all-Majors recalibration.\nFree: ABC7 
- NY (local OTA) + free stream at ABC7NY.com / ABC7 app 7 AM-1 PM ET (US)\; 
- free NYRR app has uninterrupted pro-race coverage\nPremium: ESPN2 national
-  (US)\; ESPN International / Eurosport elsewhere\nhttps://www.nyrr.org/tcs
- nycmarathon\nAnnual
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://www.nyrr.org/tcsnycmarathon
-END:VEVENT
-BEGIN:VEVENT
-UID:hyrox-elite-series-2026-london@pinnacle
-DTSTAMP:20261203T183000Z
-DTSTART:20261203T183000Z
-DTEND:20261203T213000Z
-SUMMARY:HYROX Elite Series Race 2 — London (Elite 15 Singles)
-DESCRIPTION:🟢 Elite 15 Singles under the lights at ExCeL London — men 
- 18:30\, women 20:00 local\; top 3 punch tickets to the Hong Kong Worlds.\n
- Free: HYROX official YouTube live stream — free worldwide\nhttps://hyrox
- .com/elite-series-races/\n5 Elite Series races per season
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:ENDURANCE
-URL:https://hyrox.com/elite-series-races/
-END:VEVENT
-BEGIN:VEVENT
-UID:f1-2026-abu-dhabi-finale@pinnacle
-DTSTAMP:20261206T130000Z
-DTSTART:20261206T130000Z
-DTEND:20261206T150000Z
-SUMMARY:F1 Abu Dhabi Grand Prix 2026 (Season Finale)
-DESCRIPTION:🔴 Round 24 of 24 — the finale of F1's first new-regulation
- s season\; championship decided under the lights at Yas Marina Circuit\, A
- bu Dhabi.\nFree: Race highlights free on YouTube post-race\; live free-to-
- air only in select markets — check local broadcaster\nPremium: F1 TV Pro
- /Premium\; Sky Sports F1 (UK)\; ESPN (US)\nhttps://www.formula1.com/en/rac
- ing/2026/united-arab-emirates\nAnnual
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:MOTOR
-URL:https://www.formula1.com/en/racing/2026/united-arab-emirates
+CATEGORIES:MIND
+URL:https://worldrapidandblitz.fide.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-marathon-2027@pinnacle

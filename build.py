@@ -156,10 +156,9 @@ def validate(events, vault, channels):
                 warnings.append(f"{ctx}: event_id {veid!r} matches no event "
                                 "(fresh entry — possible typo; pruned events are expected to age out)")
 
-    # A finished event is deleted 7 days after end_utc. If it ages out with no vault
-    # entry, the highlight is gone for good — so warn while there's still time to fix.
-    # Past 7 days the event is being HELD (verification blocked, or awaiting a
-    # no-highlight call), so the message flips from a countdown to an overdue sweep.
+    # The vault intake (README.md) deletes a finished event only after 7 days AND once it
+    # has a result plus a vault entry, a NO HIGHLIGHT note or a NOT VAULTED note. Highlights
+    # get harder to find with time, so warn from day 4; past 7 days it is an overdue sweep.
     vault_event_ids = {v.get("event_id") for v in vault if v.get("event_id")}
     for ev in events:
         eid = ev.get("id")
@@ -173,10 +172,10 @@ def validate(events, vault, channels):
             # Past the prune date but still here: it is being HELD (verification blocked,
             # or awaiting a no-highlight call). Not a countdown — an overdue sweep.
             warnings.append(f"events.yaml [{eid}]: HELD past prune, {days_ago - 7}d overdue with no "
-                            f"vault entry — verify a highlight or mark it no-highlight")
+                            f"vault entry — verify a highlight, or mark it no-highlight (fights: not-vaulted)")
         elif days_ago >= 4:
             warnings.append(f"events.yaml [{eid}]: ended {days_ago}d ago with no vault entry — "
-                            f"pruned in {7 - days_ago}d and the highlight is lost for good")
+                            f"run the vault intake (README.md)")
 
     return problems, warnings
 

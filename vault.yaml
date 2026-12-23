@@ -3,7 +3,7 @@
 # SINCE 2026-08-25 verification is TWO checks: HTTP 200 with a matching title/channel, AND the
 # video's duration recorded and judged (oEmbed returns no length, so a teaser passes a title match
 # on its own). Entries verified BEFORE that date were title-checked only and have NOT been
-# duration-audited — 3 of 29 entries currently carry a duration. Auditing the other 26 is open work:
+# duration-audited. Every entry added since carries a duration. Auditing the older ones is open work:
 # re-check one whenever you touch it, and add `| duration <m:ss> (<n>s)` to its comment.
 # Refresh runs append the best moment from each finished tracked event.
 
@@ -281,3 +281,347 @@
   one_liner: "The full deciding game of a 3-2 Bo5 in Shanghai — Team Spirit beat TEAM VISION to take a third Aegis, more than any team in Dota history."
   event_id: ti-2026-grand-final
   verified: "2026-08-25"
+
+# ---- All entries below added 2026-12-23 from a local session, for everything that ended Aug-Dec 2026.
+# ---- Each one: oEmbed HTTP 200 with a matching title, playable, embeddable, duration recorded.
+# ---- Control oEmbed k-XgKRJUEgQ = 200 on the same run.
+
+# oembed title: "The ultimate 45-minute race recap | HOKA UTMB Mont-Blanc 2026 (UTMB, CCC, OCC)" | channel: UTMB®  World Series | duration 45:40 (2740s)
+- id: utmb-2026-dhiman-lhirondel
+  title: "UTMB 2026 — The Race Recap"
+  subject: "Ben Dhiman & Blandine L'Hirondel"
+  date: "2026-08-29"
+  category: adventure
+  video_url: "https://www.youtube.com/watch?v=zpURYhwRjRc"
+  one_liner: "Around Mont Blanc on foot. Dhiman finishes in 18:16:29, the first winner under 19 hours, on a course rerouted for storms."
+  event_id: utmb-2026
+  verified: "2026-12-23"
+
+# oembed title: "Collen Kebinatshipi breaks own SERIES RECORD to win 400m final - Wanda Diamond League 2026" | channel: Wanda Diamond League | duration 0:35 (35s)
+- id: kebinatshipi-400m-dl-final-2026
+  title: "43.40 — Diamond League Final 2026"
+  subject: "Collen Kebinatshipi"
+  date: "2026-09-04"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=tWNGQwjuAnU"
+  one_liner: "The Diamond League record over one lap, in Brussels."
+  event_id: diamond-league-final-2026-day1
+  verified: "2026-12-23"
+
+# oembed title: "EPIC LEAD FINALS 🔥 close the curtain in Koper 🇸🇮" | channel: World Climbing | duration 17:03 (1023s)
+- id: koper-2026-lead-finals
+  title: "Lead Finals — Koper 2026"
+  subject: "Janja Garnbret & Neo Suzuki"
+  date: "2026-09-05"
+  category: adventure
+  video_url: "https://www.youtube.com/watch?v=5E1NMTUe64A"
+  one_liner: "Garnbret wins in front of her home crowd in Slovenia, and Suzuki takes the men's title."
+  event_id: ifsc-koper-2026
+  verified: "2026-12-23"
+
+# oembed title: "Extended Highlights - Final in Brussels - Wanda Diamond League 2026" | channel: Wanda Diamond League | duration 9:32 (572s)
+- id: diamond-league-final-2026-night-two
+  title: "Closing Night — Diamond League Final 2026"
+  subject: "Wanda Diamond League"
+  date: "2026-09-05"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=7atkWxq24LE"
+  one_liner: "Seven meeting records fall on the last night of the Diamond League season in Brussels."
+  event_id: diamond-league-final-2026-day2
+  verified: "2026-12-23"
+
+# oembed title: "Aryna Sabalenka vs. Elena Rybakina Extended Highlights | 2026 US Open Final" | channel: US Open Tennis Championships | duration 12:11 (731s)
+- id: us-open-2026-rybakina
+  title: "US Open 2026 Women's Final"
+  subject: "Elena Rybakina"
+  date: "2026-09-12"
+  category: team
+  video_url: "https://www.youtube.com/watch?v=47hMZmSQO2I"
+  one_liner: "Rybakina beats Sabalenka in three sets and ends her run at a third straight title."
+  event_id: us-open-2026-womens-final
+  verified: "2026-12-23"
+
+# oembed title: "Alexander Zverev vs. Ben Shelton Extended Highlights | 2026 US Open Final" | channel: US Open Tennis Championships | duration 12:13 (733s)
+- id: us-open-2026-zverev
+  title: "US Open 2026 Men's Final"
+  subject: "Alexander Zverev"
+  date: "2026-09-13"
+  category: team
+  video_url: "https://www.youtube.com/watch?v=zqTAG7tEC1k"
+  one_liner: "Zverev beats Ben Shelton in four sets in New York."
+  event_id: us-open-2026-mens-final
+  verified: "2026-12-23"
+
+# oembed title: "Women Elite Road Race Highlights | 2026 UCI Road World Championships | Tissot" | channel: UCI | duration 5:54 (354s)
+- id: uci-worlds-2026-vollering
+  title: "Rainbow Jersey — Montréal 2026 Women"
+  subject: "Demi Vollering"
+  date: "2026-09-26"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=bp-CZC6jws8"
+  one_liner: "Vollering wins the sprint for the world title after eight laps of Mount Royal."
+  event_id: uci-road-worlds-2026-women-rr
+  verified: "2026-12-23"
+
+# oembed title: "Men Elite Road Race Highlights | 2026 UCI Road World Championships | Tissot" | channel: UCI | duration 5:54 (354s)
+- id: uci-worlds-2026-mcnulty
+  title: "Rainbow Jersey — Montréal 2026 Men"
+  subject: "Brandon McNulty"
+  date: "2026-09-27"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=vpGOfWKHvz8"
+  one_liner: "McNulty rides away alone to the first American men's world title in 33 years."
+  event_id: uci-road-worlds-2026-men-rr
+  verified: "2026-12-23"
+
+# oembed title: "The Final Moments Of The Berlin Marathon Elite Women's Race | 2026 BMW Berlin Marathon" | channel: FloTrack | duration 10:05 (605s)
+- id: berlin-2026-assefa
+  title: "2:11:04 — Berlin Marathon 2026"
+  subject: "Tigst Assefa"
+  date: "2026-09-27"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=YL4_OllzlhU"
+  one_liner: "Assefa breaks her own course record with the third-fastest women's marathon ever run."
+  event_id: berlin-marathon-2026
+  verified: "2026-12-23"
+
+# oembed title: "Uzbekistan Wins the Chess Olympiad & Samarkand Goes WILD!" | channel: ChessBase India | duration 17:17 (1037s)
+- id: chess-olympiad-2026-uzbekistan
+  title: "Uzbekistan Wins the Chess Olympiad"
+  subject: "Team Uzbekistan"
+  date: "2026-09-27"
+  category: mind
+  video_url: "https://www.youtube.com/watch?v=BXk-R-A5DFw"
+  one_liner: "The home team takes gold in the last round, and Samarkand celebrates."
+  event_id: chess-olympiad-2026-final-round
+  verified: "2026-12-23"
+
+# oembed title: "Coastal Waves Bring Divers To Their Knees 🌊 (Final Title Fight 🏆) | FULL EVENT HIGHLIGHT, ITALY 2026" | channel: Red Bull Cliff Diving | duration 50:30 (3030s)
+- id: cliff-diving-2026-finale
+  title: "Cliff Diving Finale — Polignano a Mare 2026"
+  subject: "Aidan Heslop & Rhiannan Iffland"
+  date: "2026-09-27"
+  category: adventure
+  video_url: "https://www.youtube.com/watch?v=Nq47UF_aj6Y"
+  one_liner: "Rough water, dives from up to 27 metres, and two World Series champions crowned in Italy."
+  event_id: redbull-cliff-diving-2026-finale
+  verified: "2026-12-23"
+
+# oembed title: "Blastoff! SpaceX Starship launches to orbit for first time, booster splashes down" | channel: VideoFromSpace | duration 13:35 (815s)
+- id: starship-flight-14-first-orbit
+  title: "Starship Flight 14 — First Time in Orbit"
+  subject: "SpaceX"
+  date: "2026-09-28"
+  category: space
+  video_url: "https://www.youtube.com/watch?v=s2U54BS25bE"
+  one_liner: "The most powerful rocket ever built reaches orbit for the first time."
+  event_id: starship-flight-14
+  verified: "2026-12-23"
+
+# oembed title: "Blastoff! NASA's SpaceX Crew-13 launches to the International Space Station, Falcon 9 lands" | channel: VideoFromSpace | duration 10:28 (628s)
+- id: crew-13-launch
+  title: "Crew-13 Launch to the Space Station"
+  subject: "NASA & SpaceX"
+  date: "2026-10-01"
+  category: space
+  video_url: "https://www.youtube.com/watch?v=l_u9Q8R_By4"
+  one_liner: "Four people leave Cape Canaveral late in the morning and dock the same day."
+  event_id: crew-13
+  verified: "2026-12-23"
+
+# oembed title: "Top Runs from Red Bull Rampage 2026" | channel: Red Bull Bike | duration 20:31 (1231s)
+- id: rampage-2026-top-runs
+  title: "Top Runs — Red Bull Rampage 2026"
+  subject: "Robin Goomes and the field"
+  date: "2026-10-10"
+  category: adventure
+  video_url: "https://www.youtube.com/watch?v=9is2SYrub3A"
+  one_liner: "Goomes wins a third straight women's title before wind stops the men's final."
+  event_id: rampage-2026
+  verified: "2026-12-23"
+
+# oembed title: "Athletic Brewing Quick Highlights | 2026 IRONMAN World Championship" | channel: IRONMAN Triathlon | duration 14:16 (856s)
+- id: kona-2026-knibb-luis
+  title: "IRONMAN World Championship 2026"
+  subject: "Taylor Knibb & Vincent Luis"
+  date: "2026-10-10"
+  category: adventure
+  video_url: "https://www.youtube.com/watch?v=rb-L2i_A91E"
+  one_liner: "Knibb retakes the lead in the final kilometre of an eight-and-a-half-hour race."
+  event_id: ironman-worlds-kona-2026
+  verified: "2026-12-23"
+
+# oembed title: "A HUGE Performance Lights Up the Chicago Marathon | 2026 Chicago Marathon Men's Elite" | channel: FloTrack | duration 10:00 (600s)
+- id: chicago-2026-kipruto
+  title: "Chicago Marathon 2026"
+  subject: "Amos Kipruto"
+  date: "2026-10-11"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=3lqbMxeodnA"
+  one_liner: "Kipruto runs 2:01:09 through Chicago."
+  event_id: chicago-marathon-2026
+  verified: "2026-12-23"
+
+# oembed title: "FROM DREAMS TO REALITY! 🤩 Men’s Boulder final ends in dramatic fashion in SLC 🇺🇸" | channel: World Climbing | duration 14:45 (885s)
+- id: slc-2026-boulder-final
+  title: "Boulder Final — Salt Lake City 2026"
+  subject: "Yonatan Katz"
+  date: "2026-10-17"
+  category: adventure
+  video_url: "https://www.youtube.com/watch?v=t8WD4nvW2kc"
+  one_liner: "Katz wins the men's final as the boulder season closes in Utah."
+  event_id: ifsc-salt-lake-city-2026
+  verified: "2026-12-23"
+
+# oembed title: "EMOTIONS RUN HIGH with first time winner 🤩🥇" | channel: World Climbing | duration 15:42 (942s)
+- id: santiago-2026-lead-finals
+  title: "Lead Finals — Santiago 2026"
+  subject: "Jonas Utelli & Janja Garnbret"
+  date: "2026-10-25"
+  category: adventure
+  video_url: "https://www.youtube.com/watch?v=TrZYq78_C_I"
+  one_liner: "A first win for Utelli and a 52nd for Garnbret, at Chile's first World Cup."
+  event_id: ifsc-santiago-2026
+  verified: "2026-12-23"
+
+# oembed title: "BREWERS vs. RAYS: World Series Full Game 5 Highlights (October 28) | 2026 MLB Postseason" | channel: MLB | duration 24:09 (1449s)
+- id: world-series-2026-brewers
+  title: "World Series 2026 — Game 5"
+  subject: "Milwaukee Brewers"
+  date: "2026-10-28"
+  category: team
+  video_url: "https://www.youtube.com/watch?v=B4GJazslV4Q"
+  one_liner: "The Brewers beat Tampa Bay for the first title in their history."
+  event_id: world-series-2026
+  verified: "2026-12-23"
+
+# oembed title: "Hamburg 2026 Singles Men Elite 15 | Highlights | HYROX" | channel: HYROX: The World Series of Fitness Racing | duration 16:55 (1015s)
+- id: hyrox-hamburg-2026-men
+  title: "HYROX Elite 15 — Hamburg 2026"
+  subject: "Sean Noble"
+  date: "2026-10-30"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=6hg8EOcbHj8"
+  one_liner: "Fifty-three minutes of racing, won by two seconds."
+  event_id: hyrox-elite-series-2026-hamburg
+  verified: "2026-12-23"
+
+# oembed title: "Race Highlights | 2026 Mexico City Grand Prix" | channel: FORMULA 1 | duration 8:07 (487s)
+- id: f1-2026-mexico-antonelli-champion
+  title: "Champion at 20 — Mexico City 2026"
+  subject: "Kimi Antonelli"
+  date: "2026-11-01"
+  category: motor
+  video_url: "https://www.youtube.com/watch?v=tIiRK7hKScU"
+  one_liner: "Third place makes Antonelli the youngest champion in Formula 1 history."
+  event_id: f1-2026-title-clinch-watch
+  verified: "2026-12-23"
+
+# oembed title: "DEBUT PARA LA HISTORIA DE ALMGREN Y CHEPKIRUI REPITE GESTA | RESUMEN MARATÓN NUEVA YORK 2026" | channel: Eurosport España | duration 10:08 (608s)
+- id: nyc-marathon-2026-almgren
+  title: "New York City Marathon 2026"
+  subject: "Andreas Almgren & Sheila Chepkirui"
+  date: "2026-11-01"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=AtoubPILXLw"
+  one_liner: "Almgren wins his first marathon in 2:06:01, and Chepkirui wins a sprint in the park. Spanish commentary."
+  event_id: nyc-marathon-2026
+  verified: "2026-12-23"
+
+# oembed title: "Replay! SpaceX Starship Flight 15 Reentry and Historic Catch at Starbase" | channel: VideoFromSpace | duration 18:09 (1089s)
+- id: starship-flight-15-first-ship-catch
+  title: "Starship Flight 15 — First Ship Catch"
+  subject: "SpaceX"
+  date: "2026-11-14"
+  category: space
+  video_url: "https://www.youtube.com/watch?v=KqGPHd7XAbs"
+  one_liner: "A spacecraft comes home from orbit and lands in the arms of its launch tower, a first."
+  verified: "2026-12-23"
+
+# oembed title: "Finals Highlights | Worlds 2026" | channel: LoL Esports | duration 24:17 (1457s)
+- id: lol-worlds-2026-blg
+  title: "LoL Worlds 2026 Final"
+  subject: "Bilibili Gaming"
+  date: "2026-11-14"
+  category: mind
+  video_url: "https://www.youtube.com/watch?v=DPAay3UOWsc"
+  one_liner: "BLG beat Gen.G 3-1 in Brooklyn to lift the Summoner's Cup."
+  event_id: lol-worlds-2026-final
+  verified: "2026-12-23"
+
+# oembed title: "Blastoff! China Launches Shenzhou-24 with Nation's First Foreign Astronaut" | channel: VideoFromSpace | duration 8:51 (531s)
+- id: shenzhou-24-launch
+  title: "Shenzhou-24 Launch to Tiangong"
+  subject: "China Manned Space Agency"
+  date: "2026-11-25"
+  category: space
+  video_url: "https://www.youtube.com/watch?v=1-tmUG-IrqQ"
+  one_liner: "The first foreign astronaut to visit China's space station lifts off from Jiuquan."
+  event_id: shenzhou-24
+  verified: "2026-12-23"
+
+# oembed title: "London 2026 Singles Men Elite 15 | Highlights | HYROX" | channel: HYROX: The World Series of Fitness Racing | duration 18:20 (1100s)
+- id: hyrox-london-2026-men
+  title: "HYROX Elite 15 — London 2026"
+  subject: "Alexander Rončević"
+  date: "2026-12-03"
+  category: endurance
+  video_url: "https://www.youtube.com/watch?v=cirEMpN1Qyw"
+  one_liner: "Rončević comes from behind to win in 52:28."
+  event_id: hyrox-elite-series-2026-london
+  verified: "2026-12-23"
+
+# oembed title: "Race Highlights | 2026 Abu Dhabi Grand Prix" | channel: FORMULA 1 | duration 8:11 (491s)
+- id: f1-2026-abu-dhabi-verstappen
+  title: "Abu Dhabi Grand Prix 2026"
+  subject: "Max Verstappen"
+  date: "2026-12-06"
+  category: motor
+  video_url: "https://www.youtube.com/watch?v=gYVEQWkpIMA"
+  one_liner: "Verstappen starts fourth and takes the lead on the second-last lap of the season."
+  event_id: f1-2026-abu-dhabi-finale
+  verified: "2026-12-23"
+
+# oembed title: "THE MOMENT Javokhir Sindarov BECAME WORLD CHESS CHAMPION!" | channel: Chess.com | duration 10:05 (605s)
+- id: sindarov-world-champion-2026
+  title: "The Moment Sindarov Became World Champion"
+  subject: "Javokhir Sindarov"
+  date: "2026-12-10"
+  category: mind
+  video_url: "https://www.youtube.com/watch?v=xU8O8gUykwI"
+  one_liner: "Sindarov beats Gukesh in Geneva with a game to spare."
+  event_id: wcc-2026-gukesh-sindarov
+  verified: "2026-12-23"
+
+# oembed title: "GRAND FINAL! NAVI vs FURIA - HIGHLIGHTS - PGL Major Singapore 2026 - Playoffs | CS2" | channel: PGL Counter-Strike Highlights | duration 1:36:39 (5799s)
+- id: cs2-singapore-major-2026-furia
+  title: "Singapore Major 2026 — Grand Final"
+  subject: "FURIA"
+  date: "2026-12-13"
+  category: mind
+  video_url: "https://www.youtube.com/watch?v=Qri_SDpx2gc"
+  one_liner: "FURIA beat NAVI 3-1 to win Counter-Strike's biggest title."
+  event_id: cs2-pgl-major-singapore-2026-grand-final
+  verified: "2026-12-23"
+
+# oembed title: "Highlights: Lexus Pipe Masters 2026 - End of Event" | channel: World Surf League | duration 10:28 (628s)
+- id: pipe-masters-2026-finals-day
+  title: "Pipe Masters 2026"
+  subject: "Molly Picklum & Leonardo Fioravanti"
+  date: "2026-12-19"
+  category: adventure
+  video_url: "https://www.youtube.com/watch?v=Gt9WcmmsjhQ"
+  one_liner: "The last day of the season at Pipeline, with both world titles decided."
+  event_id: pipe-masters-2026
+  verified: "2026-12-23"
+
+# oembed title: "Historic! SpaceX Starship Catch Delivers ‘Holy Grail of Rocketry’ on Flight 16" | channel: VideoFromSpace | duration 16:55 (1015s)
+- id: starship-flight-16-double-catch
+  title: "Starship Flight 16 — Double Catch"
+  subject: "SpaceX"
+  date: "2026-12-22"
+  category: space
+  video_url: "https://www.youtube.com/watch?v=baGihisshrI"
+  one_liner: "The booster was caught on launch day and the ship a day later. No orbital rocket had ever come back whole."
+  event_id: starship-flight-16
+  verified: "2026-12-23"
